@@ -1,4 +1,4 @@
-export type TrippelTrumfStatus = "completed" | "expected" | "none";
+export type TrippelTrumfStatus = "completed" | "confirmed" | "expected" | "none";
 
 export interface TrippelTrumfDate {
   /** ISO-dato YYYY-MM-DD, eller null når måneden ikke har Trippel-Trumf */
@@ -15,7 +15,7 @@ export interface TrippelTrumfDate {
  * Forventede datoer følger historisk ukemønster og er ikke offisielle.
  * Oppdater når Trumf bekrefter neste dato på https://www.trumf.no/trippel-trumf
  */
-export const TRIPPEL_TRUMF_CHECKED_AT = "2026-09-07";
+export const TRIPPEL_TRUMF_CHECKED_AT = "2026-12-02";
 
 export const trippelTrumfDates2026: TrippelTrumfDate[] = [
   { date: "2026-01-15", label: "15. januar 2026", status: "completed" },
@@ -46,31 +46,32 @@ export const trippelTrumfDates2026: TrippelTrumfDate[] = [
   {
     date: "2026-09-17",
     label: "17. september 2026",
-    status: "expected",
-    note: "Uke 38 · historisk mønster",
+    status: "completed",
+    note: "Uke 38",
   },
   {
     date: "2026-10-15",
     label: "15. oktober 2026",
-    status: "expected",
-    note: "Uke 42 · historisk mønster",
+    status: "completed",
+    note: "Uke 42",
   },
   {
     date: "2026-11-12",
     label: "12. november 2026",
-    status: "expected",
-    note: "Uke 46 · historisk mønster",
+    status: "completed",
+    note: "Uke 46",
   },
   {
     date: "2026-12-03",
     label: "3. desember 2026",
-    status: "expected",
-    note: "Uke 49 · mulig ekstra dag senere i desember",
+    status: "confirmed",
+    note: "Uke 49 · bekreftet i KIWI og SPAR sine kundeaviser",
   },
 ];
 
 const STATUS_LABEL: Record<TrippelTrumfStatus, string> = {
   completed: "Gjennomført",
+  confirmed: "Bekreftet",
   expected: "Forventet",
   none: "Ingen",
 };
@@ -85,7 +86,7 @@ export function getUpcomingTrippelTrumfDates(
 ): TrippelTrumfDate[] {
   return trippelTrumfDates2026.filter((entry) => {
     if (!entry.date) return false;
-    if (entry.status === "expected") return entry.date >= todayIso;
+    if (entry.status === "expected" || entry.status === "confirmed") return entry.date >= todayIso;
     if (entry.status === "completed") return entry.date >= todayIso;
     return false;
   });
@@ -100,8 +101,9 @@ export function getNextTrippelTrumfDate(
 export function buildTrippelTrumfTableRows(
   entries: TrippelTrumfDate[] = trippelTrumfDates2026,
 ): { label: string; value: string }[] {
+  const todayIso = new Date().toLocaleDateString("sv-SE", { timeZone: "Europe/Oslo" });
   return entries.map((entry) => {
-    const status = formatTrippelTrumfStatus(entry.status);
+    const status = formatTrippelTrumfStatus(entry.status === "confirmed" && entry.date && entry.date < todayIso ? "completed" : entry.status);
     const value = entry.note ? `${status} · ${entry.note}` : status;
     return { label: entry.label, value };
   });

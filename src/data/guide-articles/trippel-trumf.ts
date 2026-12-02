@@ -33,7 +33,7 @@ const checkedLabel = formatCheckedAt(TRIPPEL_TRUMF_CHECKED_AT);
 const shortAnswer = next
   ? next.status === "expected"
     ? `Neste forventede Trippel-Trumf er ${next.label}. Datoen er basert på historisk mønster og er ikke offisielt bekreftet av Trumf ennå. Sjekk alltid [Trumfs egen side](https://www.trumf.no/trippel-trumf) før du planlegger storhandelen.`
-    : `Neste Trippel-Trumf er ${next.label}. Bekreft alltid på [trumf.no/trippel-trumf](https://www.trumf.no/trippel-trumf) før du handler.`
+    : `Neste Trippel-Trumf er bekreftet til ${next.label}. Datoen er annonsert i KIWI og SPAR sine kundeaviser for uke 49. Sjekk [Trumfs egen side](https://www.trumf.no/trippel-trumf) for vilkår.`
   : "Ingen kommende Trippel-Trumf-dato er registrert her akkurat nå. Følg [trumf.no/trippel-trumf](https://www.trumf.no/trippel-trumf) og Trumf-appen for neste kunngjøring.";
 
 export const trippelTrumf: Omit<GuideArticleContent, "readTimeMinutes"> = {
@@ -112,13 +112,13 @@ export const trippelTrumf: Omit<GuideArticleContent, "readTimeMinutes"> = {
       answer: next
         ? next.status === "expected"
           ? `Neste forventede dato er ${next.label}. Trumf bekrefter vanligvis dagen med kort varsel, så sjekk trumf.no eller appen før du handler.`
-          : `Neste registrerte dato er ${next.label}. Bekreft på trumf.no før du regner den som sikker.`
+          : `Neste bekreftede dato er ${next.label}. KIWI og SPAR har annonsert kampanjen i kundeavisene for uke 49.`
         : "Vi har ingen kommende dato i oversikten akkurat nå. Følg Trumf-appen og trumf.no.",
     },
     {
       question: "Er datoene offisielle?",
       answer:
-        "Gjennomførte datoer er bekreftet. Kommende datoer merket «forventet» bygger på historisk ukemønster. Trumf publiserer ikke en offisiell årsplan på forhånd.",
+        "Datoer merket «bekreftet» er annonsert av en kampanjearrangør. Gjennomførte datoer er passert. Kommende datoer merket «forventet» bygger på historisk ukemønster. Trumf publiserer ikke en offisiell årsplan på forhånd.",
     },
     {
       question: "Er det Trippel-Trumf i juli?",
@@ -137,6 +137,9 @@ export const trippelTrumf: Omit<GuideArticleContent, "readTimeMinutes"> = {
     },
   ],
   sources: [
+    { label: "KIWI: Kundeavis uke 49 (3. desember)", url: "https://kiwi.no/filer/f83b0b51469f29c5b2d9d8c42068ef89093392a2" },
+    { label: "SPAR: Kundeavis uke 49 (3. desember)", url: "https://spar.no/filer/be8504e969052fb169e82c7cc351d9dcfe2e56b9" },
+    { label: "Kredittkort360: historiske Trippel-Trumf-datoer", url: "https://kredittkort360.com/guide/trippeltrumf/" },
     {
       label: "Trumf: Trippel-Trumf-torsdag",
       url: "https://www.trumf.no/trippel-trumf",
