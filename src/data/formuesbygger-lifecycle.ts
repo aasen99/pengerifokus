@@ -28,7 +28,7 @@ export const formuesbyggerLifecycle: Record<
   "johan-johannson": { birthDate: "1967-01-25" },
   "kygo": { birthDate: "1991-09-11" },
   "magnus-carlsen": { birthDate: "1990-11-30" },
-  "warren-buffett": { birthDate: "1930-08-30" },
+  "warren-buffett": { birthDate: "1930-08-30", deathDate: "2026-12-01" },
   "steve-jobs": { birthDate: "1955-02-24", deathDate: "2011-10-05" },
   "george-lucas": { birthDate: "1944-05-14" },
   "rihanna": { birthDate: "1988-02-20" },
