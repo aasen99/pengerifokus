@@ -49,6 +49,7 @@ export const metadata: Metadata = {
     canonical: "/",
   },
   category: "finance",
+  other: { "google-adsense-account": "ca-pub-3258210332401107" },
 };
 
 export default function RootLayout({
