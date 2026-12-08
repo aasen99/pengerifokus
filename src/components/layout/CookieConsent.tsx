@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import Link from "next/link";
 import { GoogleAnalytics } from "@/components/seo/GoogleAnalytics";
 import {
   COOKIE_CONSENT_OPEN_EVENT,
@@ -26,6 +27,10 @@ function CookieBanner({
     >
       <div className="mx-auto flex max-w-6xl flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
         <div className="max-w-3xl">
+          <div className="mb-3 flex items-center gap-2">
+            <span aria-hidden="true" className="flex h-8 w-8 items-center justify-center rounded-lg bg-stone-800 text-sm font-bold text-white">P</span>
+            <span className="text-sm font-semibold text-stone-900">Penger i Fokus</span>
+          </div>
           <p
             id="cookie-consent-title"
             className="text-sm font-semibold text-stone-900 sm:text-base"
@@ -39,6 +44,7 @@ function CookieBanner({
             Vi bruker valgfri analyse via Google Analytics for å forstå hvordan
             siden brukes. Du kan godta eller avslå. Valget ditt lagres lokalt i
             nettleseren og kan endres når som helst via lenken i bunnteksten.
+            {" "}<Link href="/personvern" className="underline">Les personvernreglene.</Link>
           </p>
         </div>
         <div className="flex shrink-0 flex-col gap-2 sm:flex-row">
