@@ -8,7 +8,7 @@ const scriptId = "pengerifokus-adsense";
 type AdSenseWindow = Window & { adsbygoogle?: Record<string, never>[] };
 
 export function HaalandAd() {
-  const slot = process.env.NEXT_PUBLIC_ADSENSE_HAALAND_SLOT?.trim();
+  const slot = process.env.NEXT_PUBLIC_ADSENSE_HAALAND_SLOT?.trim() || "4766812645";
   const enabled =
     process.env.NEXT_PUBLIC_ADSENSE_CMP_READY === "true" &&
     Boolean(slot && /^\d+$/.test(slot));
@@ -56,7 +56,7 @@ export function HaalandAd() {
         style={{ display: "block", minHeight: 90 }}
         data-ad-client={client}
         data-ad-slot={slot}
-        data-ad-format="horizontal"
+        data-ad-format="auto"
         data-full-width-responsive="true"
       />
     </aside>
