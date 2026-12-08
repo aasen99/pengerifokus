@@ -178,6 +178,12 @@ export const publicRoutes: PublicRoute[] = [
   },
   ...emneRoutes,
   {
+    path: "/personvern",
+    priority: 0.4,
+    changeFrequency: "yearly",
+    lastModified: "2026-12-08",
+  },
+  {
     path: "/om",
     priority: 0.7,
     changeFrequency: "yearly",
