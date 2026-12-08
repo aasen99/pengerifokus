@@ -71,6 +71,7 @@ export function Footer() {
           <Link href="/om" className="text-stone-600 hover:text-orange-600">
             Om
           </Link>
+          <Link href="/personvern" className="text-stone-600 hover:text-orange-600">Personvern</Link>
           <CookiePreferencesLink />
         </div>
       </div>
