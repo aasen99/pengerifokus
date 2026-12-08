@@ -3,7 +3,7 @@ export const omPage = {
   seoTitle: "Om Penger i Fokus",
   seoDescription:
     "Penger i Fokus er et gratis norsk nettsted for privatøkonomi. Kalkulatorer, guider og forklaringer uten bankjargong, laget av Benjamin.",
-  lastModifiedIso: "2026-08-19",
+  lastModifiedIso: "2026-12-08",
   intro:
     "Penger i Fokus er laget for deg som vil forstå mer av din egen økonomi uten å måtte lese deg gjennom kompliserte vilkår, tunge faguttrykk eller innhold skrevet for økonomer.",
   sections: [
@@ -44,9 +44,17 @@ export const omPage = {
     {
       heading: "Gratis og åpent",
       paragraphs: [
-        "Alt innhold og alle verktøy på Penger i Fokus er gratis å bruke. Siden har ingen betalingsmur og inneholder i dag ingen tradisjonell bannerreklame.",
-        "Dersom Penger i Fokus senere bruker annonselenker eller inngår kommersielle samarbeid, skal dette alltid merkes tydelig. Eventuelle samarbeid skal bidra til å holde innholdet gratis, utvikle bedre verktøy eller gi brukerne relevante fordeler.",
+        "Alt innhold og alle verktøy på Penger i Fokus er gratis å bruke. Siden har ingen betalingsmur. Et begrenset antall tydelig merkede annonser kan bidra til å finansiere driften.",
+        "Annonselenker og kommersielle samarbeid skal alltid merkes tydelig. Inntektene skal bidra til å holde innholdet gratis, utvikle bedre verktøy eller gi brukerne relevante fordeler.",
         "En kommersiell forbindelse skal aldri skjules eller få bestemme konklusjonen i en guide.",
+      ],
+    },
+    {
+      heading: "Personvern og annonser",
+      paragraphs: [
+        "Vi bruker valgfri Google Analytics for å forstå hvordan nettstedet brukes. Du kan endre valget via informasjonskapselinnstillingene i bunnteksten.",
+        "På sider med Google AdSense kan Google og annonsepartnere behandle informasjon, blant annet informasjonskapsler og enhetsopplysninger, for å vise og måle annonser. Annonsevalg håndteres separat gjennom Googles samtykkeløsning. Du kan endre disse valgene via personvern- og informasjonskapselinnstillingene som følger annonseløsningen.",
+        "Les mer om [hvordan Google bruker informasjon fra nettsteder som benytter Googles tjenester](https://policies.google.com/technologies/partner-sites?hl=no).",
       ],
     },
     {
