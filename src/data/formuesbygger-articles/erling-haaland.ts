@@ -21,6 +21,16 @@ const NIKE =
   "https://about.nike.com/en/newsroom/releases/erling-haaland-signs-with-nike";
 const REUTERS_YOUTUBE =
   "https://www.reuters.com/sports/soccer/man-citys-haaland-reveals-quirky-routines-youtube-debut-2025-10-24/";
+const FORBES_SOCCER = "https://www.forbes.com.au/news/billionaires/highest-paid-soccer-players-2026-messi-hits-a-new-high-but-cant-touch-ronaldo/";
+const KAPITAL_2026 = "https://www.finansavisen.no/finans/2026/09/16/8378732/norges-400-rikeste-daehlie-blir-som-en-narvesen-kiosk-sammenlignet-med-haaland";
+const PILLAGE2_2025 = "https://e24.no/boers-og-finans/i/KLvVxe/haalands-luxembourg-verdier-oekte-til-483-millioner";
+const PILLAGE3_2025 = "https://www.proff.no/selskap/pillage-3-as/hafrsfjord/-/IFEBX2K0000";
+const PILLAGE3_PORTFOLIO = "https://www.finansavisen.no/finans/2026/07/29/8369037/haalands-aksjeportefoljen-verdt-367-millioner-etter-ny-resultatrekord";
+const YORK = "https://e24.no/naeringsliv/i/wrMb3M/haaland-selskap-sitter-paa-250-mill";
+const TAX = "https://www.vg.no/sport/i/PvRvmX/skattelistene-2025-dette-tjente-norges-landslag-i-fotball";
+const CAPOLOGY = "https://www.capology.com/player/erling-haaland-36728/";
+const YOUTUBE_STATS = "https://digitalcreators.jp/en/channel/en/UCOlyWftmF4SxONwrS1KUsxA/";
+const CHESS_PILOT = "https://www.totalchess.com/";
 const NFF =
   "https://www.fotball.no/landslag/kampprogram/a-lag-herrer/erling-braut-haaland2/";
 const YOUTUBE = "https://www.youtube.com/@erling";
@@ -49,7 +59,7 @@ export const erlingHaalandArticle = buildFormuesbyggerArticle({
     {
       label: "Anslått fast årslønn",
       value: "ca. 339 mill. kr",
-      note: "Capology og E24, 2026",
+      note: "Capology, 2026/27; avrundet NOK-eksempel",
     },
     {
       label: "Anslått ukelønn",
@@ -58,24 +68,24 @@ export const erlingHaalandArticle = buildFormuesbyggerArticle({
     },
     {
       label: "Samlede årsinntekter",
-      value: "80 mill. dollar",
-      note: "Forbes, måleperiode 2025 til 2026",
+      value: "85 mill. dollar",
+      note: "Forbes, prognose for 2026/27",
     },
     {
       label: "Anslått formue",
-      value: "4,1 mrd. kr",
-      note: "Kapital, 2025",
+      value: "4,3 mrd. kr",
+      note: "Kapital, september 2026",
     },
   ],
   factCardsNote:
-    "Lønn, samlet inntekt og formue er tre forskjellige størrelser. Fast klubblønn er før bonuser. Forbes-tallet er samlede inntekter i en 12-månedersperiode. Kapital-tallet er et medieanslag på formue.",
+    "Lønn, samlet inntekt og formue er tre forskjellige størrelser. Fast klubblønn er før bonuser. Forbes-tallet er en inntektsprognose for sesongen 2026/27. Kapitals formuesanslag inkluderer nåverdien av forventede fremtidige inntekter.",
   shortAnswer: `Erling Haalands faste bruttolønn i Manchester City er anslått til 525 000 pund i uken. Det tilsvarer 27,3 millioner pund eller omtrent 339 millioner kroner i året før bonuser.
 
 Manchester City har ikke offentliggjort lønnen. Tallene bygger derfor på estimater fra lønnsdatabasen Capology, gjengitt av blant andre [E24](${E24_SALARY}).
 
-[Forbes](${FORBES_2026}) anslår samtidig at Haaland hadde samlede inntekter på 80 millioner dollar i perioden fra 1. mai 2025 til 1. mai 2026. Av dette kom 60 millioner dollar fra aktivitet på banen og 20 millioner dollar fra sponsoravtaler og andre kommersielle inntekter.
+[Forbes](${FORBES_SOCCER}) anslo i oktober 2026 at Haaland vil tjene 85 millioner dollar i 2026/27: 60 millioner på banen og 25 millioner utenfor banen. Dette er en prognose før skatt og agenthonorarer, ikke et ferdig årsregnskap.
 
-[Kapital](${AFTENPOSTEN_KAPITAL}) anslo Haalands formue til 4,1 milliarder kroner i 2025. Dette er et medieanslag på samlet formue og må ikke forveksles med lønn eller penger på konto.`,
+[Kapital](${KAPITAL_2026}) anslo formuen til 4,3 milliarder kroner i september 2026. Anslaget inkluderer nåverdien av forventede fremtidige inntekter frem til 2034 og viser derfor ikke bare kapital han allerede eier.`,
   timelinePlacement: "late",
   bodySections: [
     {
@@ -101,7 +111,7 @@ Manchester City har ikke offentliggjort lønnen. Tallene bygger derfor på estim
     {
       heading: "Fast lønn mot samlet inntekt",
       paragraphs: [
-        "Fast klubblønn, inntekter på banen og inntekter utenfor banen måler tre ulike ting. Forbes-tallene er anslag før skatt og agenthonorarer.",
+        "Fast klubblønn, inntekter på banen og inntekter utenfor banen måler tre ulike ting. Forbes-tallene er anslag før skatt og agenthonorarer. I mai 2026 anslo [Forbes](https://www.forbes.com/sites/brettknight/2026/05/22/the-worlds-highest-paid-athletes-25-and-under-for-2026/) 80 millioner dollar for perioden mai 2025–mai 2026. Oktoberprognosen på 85 millioner gjelder en annen periode.",
       ],
       cards: [
         {
@@ -113,7 +123,7 @@ Manchester City har ikke offentliggjort lønnen. Tallene bygger derfor på estim
         {
           title: "Inntekter på banen",
           paragraphs: [
-            `[Forbes](${FORBES_2026}) anslår 60 millioner dollar fra aktivitet på banen i måleperioden 1. mai 2025 til 1. mai 2026.`,
+            `[Forbes](${FORBES_SOCCER}) anslår 60 millioner dollar fra sportslige inntekter i 2026/27.`,
           ],
           bullets: [
             "Fast klubblønn",
@@ -125,7 +135,7 @@ Manchester City har ikke offentliggjort lønnen. Tallene bygger derfor på estim
         {
           title: "Inntekter utenfor banen",
           paragraphs: [
-            `[Forbes](${FORBES_2026}) anslår 20 millioner dollar fra aktivitet utenfor banen i samme periode.`,
+            `[Forbes](${FORBES_SOCCER}) anslår 25 millioner dollar utenfor banen i 2026/27.`,
           ],
           bullets: [
             "Sponsoravtaler",
@@ -173,9 +183,16 @@ Manchester City har ikke offentliggjort lønnen. Tallene bygger derfor på estim
     {
       heading: "Hvor stor er formuen til Haaland?",
       paragraphs: [
-        `[Kapital](${AFTENPOSTEN_KAPITAL}) anslo Haalands formue til 4,1 milliarder kroner i 2025. Det plasserte ham som nummer 114 på listen over Norges rikeste og gjorde ham til tidenes rikeste norske fotballspiller, ifølge Aftenposten og NTB.`,
+        `[Kapital](${KAPITAL_2026}) anslo Haalands formue til 4,3 milliarder kroner i 2026, mot 4,1 milliarder i 2025. Han ble nummer 123 på 400-listen i september 2026. Metoden bygger på forventede inntekter frem til 2034, justert for blant annet skatt og kostnader og omregnet til nåverdi.`,
         "Formuestallet er et medieanslag. Det er ikke det samme som skattemessig formue, kontanter på bankkonto, samlet karriereinntekt eller verdiene som er synlige i enkelte selskapsregnskaper.",
         "Ikke forsøk å beregne en ny formue ved å legge sammen lønn, sponsorinntekter og selskapsverdier. Deler av verdiene kan allerede være inkludert i Kapital-anslaget.",
+      ],
+    },
+    {
+      heading: "Haalands inntekt og formue i skattelistene",
+      paragraphs: [
+        `I skattelistene for inntektsåret 2025, omtalt av [VG](${TAX}) 2. desember 2026, står Haaland med omtrent 196 000 kroner i skattemessig inntekt og 36,4 millioner kroner i skattemessig formue i Norge.`,
+        "Norske skattelister viser ikke nødvendigvis samlet inntekt eller formue på verdensbasis for en person bosatt i utlandet. Skattemessige verdier følger dessuten andre verdsettelsesregler enn Kapitals anslag. Tallene kan derfor ikke sammenlignes direkte med klubblønn eller formuesanslag.",
       ],
     },
     {
@@ -188,28 +205,32 @@ Manchester City har ikke offentliggjort lønnen. Tallene bygger derfor på estim
         {
           title: "Pillage 2",
           paragraphs: [
-            `[Pillage 2](${E24_PILLAGE2}) er et morselskap registrert i Luxembourg. [E24](${E24_PILLAGE2}) omtalte 2024-regnskapet slik:`,
+            `Pillage 2 er et morselskap i Luxembourg. Ifølge [E24](${PILLAGE2_2025}) hadde selskapet verdier tilsvarende rundt 483 millioner kroner ved utgangen av 2025.`,
           ],
           bullets: [
-            "Eiendeler på 29,6 millioner euro",
-            "Omtrent 347 millioner kroner etter valutakursen E24 benyttet",
-            "Nesten alle eiendelene var finansielle",
-            "Årsresultat på omtrent minus 300 000 euro",
-            "Kontantbeholdning på omtrent 79 000 euro",
+            "2025: verdier på rundt 483 millioner kroner",
+            "2024: eiendeler på 29,6 millioner euro, tilsvarende rundt 347 millioner kroner ved tidligere omtale",
+            "Kronebeløpene bygger på valutakursene brukt i medieomtalen og er ikke en ren avkastningsberegning",
           ],
         },
         {
           title: "Pillage 3",
           paragraphs: [
-            `Pillage 3 brukes til investeringer, blant annet i det norske aksjemarkedet. [E24](${E24_PILLAGE3}) omtalte 2024-regnskapet slik:`,
+            `Pillage 3 investerer blant annet i aksjer. [Proff](${PILLAGE3_2025}) viser nøkkeltall for regnskapsåret 2025, mens [Finansavisen](${PILLAGE3_PORTFOLIO}) omtaler aksjeporteføljen.`,
           ],
           bullets: [
-            "Resultat på 24,5 millioner kroner",
-            "Aksjer og andre investeringer verdsatt til omtrent 223 millioner kroner",
-            "Bokført egenkapital på 127,9 millioner kroner",
-            "Egenkapitalen økte fra 13,4 millioner kroner året før",
+            "Resultat før skatt: 40,5 millioner kroner i 2025 (24,5 millioner i 2024)",
+            "Aksjeportefølje: rundt 367 millioner kroner ved utgangen av 2025, ifølge Finansavisen",
+            "Bokført egenkapital: 168,4 millioner kroner i 2025 (127,9 millioner i 2024)",
           ],
         },
+      ],
+    },
+    {
+      heading: "York Promotions – selskap i Storbritannia",
+      paragraphs: [
+        `[E24](${YORK}) omtalte 30. september 2026 at Haaland-eide York Promotions hadde netto eiendeler på 19,6 millioner pund ved utgangen av 2025, tilsvarende omtrent 250 millioner kroner etter kursen i omtalen.`,
+        "Netto eiendeler i selskapet er ikke det samme som kontantbeholdning eller personlig inntekt. Selskapsverdiene skal heller ikke legges oppå Kapitals formuesanslag uten en fullstendig oversikt over eierskap og verdsettelse.",
       ],
     },
     {
@@ -220,7 +241,7 @@ Manchester City har ikke offentliggjort lønnen. Tallene bygger derfor på estim
       bullets: [
         "Investeringsbeløpet er ikke offentliggjort",
         "Haaland omtales som en strategisk investor",
-        "En pilotturnering er planlagt høsten 2026",
+        `Pilotturneringen ble arrangert i Budapest 10.–20. november 2026, ifølge [Total Chess](${CHESS_PILOT})`,
         "Første fulle sesong er planlagt i 2027",
         "Turneringen skal ha fire arrangementer per sesong",
         "Minste årlige premiepott er 2,7 millioner dollar",
@@ -242,15 +263,15 @@ Manchester City har ikke offentliggjort lønnen. Tallene bygger derfor på estim
         `Haaland lanserte sin [offisielle YouTube-kanal](${YOUTUBE}) i oktober 2025. [Reuters](${REUTERS_YOUTUBE}) omtalte den første lengre videoen, «Day in the Life of a Pro Footballer», som viste trening, kosthold, restitusjon og livet utenfor fotballbanen.`,
         "Kanalen nådde én million abonnenter etter omtrent 35 dager. Kanalen er utviklet i samarbeid med agenturet Tatica.",
         "Haaland bygger en direkte kanal til sitt eget publikum. Han blir mindre avhengig av klubben og tradisjonelle medier. Kanalen kan gjøre ham mer verdifull for sponsorer, og han kontrollerer i større grad hvordan merkevaren presenteres. Plattformen kan senere brukes til egne produkter og prosjekter.",
-        "Videoene kan gi annonseinntekter, men de faktiske inntektene er ikke offentliggjort. Tredjepartsestimater for YouTube-inntekter brukes ikke som fakta her.",
+        `Videoene kan gi annonseinntekter, men de faktiske inntektene er ikke offentliggjort. Abonnenter og videoer er kontrollert mot [YouTube](${YOUTUBE}); samlet visningstall er et avrundet øyeblikksbilde fra [Digital Creators](${YOUTUBE_STATS}).`,
       ],
       table: {
-        caption: "Status 27. august 2026",
+        caption: "Status 8. desember 2026 (avrundet; kanal og tredjepartsstatistikk)",
         headers: ["YouTube-tall", "Status"],
         rows: [
-          ["Abonnenter", "ca. 4,36 millioner"],
-          ["Videoer", "68"],
-          ["Samlede visninger", "ca. 218 millioner"],
+          ["Abonnenter", "ca. 4,66 millioner"],
+          ["Videoer", "76"],
+          ["Samlede visninger", "ca. 264 millioner"],
         ],
       },
     },
@@ -326,23 +347,38 @@ Manchester City har ikke offentliggjort lønnen. Tallene bygger derfor på estim
       description:
         "Per 27. august 2026 hadde kanalen omtrent 4,36 millioner abonnenter, 68 videoer og 218 millioner visninger.",
     },
+    {
+      date: "september 2026",
+      title: "Kapital økte formuesanslaget til 4,3 milliarder kroner",
+      description: "Anslaget omfatter nåverdien av forventede fremtidige inntekter.",
+    },
+    {
+      date: "oktober 2026",
+      title: "Forbes anslo inntekter på 85 millioner dollar for 2026/27",
+      description: "Prognosen fordeler seg på 60 millioner dollar på banen og 25 millioner utenfor banen.",
+    },
+    {
+      date: "desember 2026",
+      title: "YouTube-kanalen nådde rundt 4,66 millioner abonnenter",
+      description: "Ved kontroll 8. desember var kanalen oppført med 76 videoer og rundt 264 millioner samlede visninger.",
+    },
   ],
   wealthSources: [
     {
       category: "lonn",
-      description: `Fast klubblønn i Manchester City er anslått til £525 000 i uken, eller omtrent 339 millioner kroner i året før bonuser, ifølge [E24](${E24_SALARY}) og Capology. [Forbes](${FORBES_2026}) anslår 60 millioner dollar fra aktivitet på banen i perioden 1. mai 2025 til 1. mai 2026, et tall som kan omfatte lønn, bonuser og andre sportslige inntekter.`,
+      description: `Fast klubblønn i Manchester City er anslått til £525 000 i uken, eller omtrent 339 millioner kroner i året før bonuser, ifølge [E24](${E24_SALARY}) og Capology. [Forbes](${FORBES_SOCCER}) anslår 60 millioner dollar på banen i 2026/27, inkludert lønn, bonuser og eventuelle andre klubbrelaterte inntekter.`,
     },
     {
       category: "royalty",
-      description: `[Forbes](${FORBES_2026}) anslår 20 millioner dollar utenfor banen i samme periode. [Nike](${NIKE}) har bekreftet samarbeidet, men ikke verdien. YouTube-kanalen kan gi annonseinntekter, men beløpet er ikke offentliggjort.`,
+      description: `[Forbes](${FORBES_SOCCER}) anslår 25 millioner dollar utenfor banen i 2026/27. [Nike](${NIKE}) har bekreftet samarbeidet, men ikke verdien. YouTube-kanalen kan gi annonseinntekter, men beløpet er ikke offentliggjort.`,
     },
     {
       category: "selskaper",
-      description: `[Pillage 2](${E24_PILLAGE2}) i Luxembourg hadde eiendeler på 29,6 millioner euro i 2024-regnskapet, ifølge E24. [Pillage 3](${E24_PILLAGE3}) hadde bokført egenkapital på 127,9 millioner kroner. Chess Mates er en betydelig eier i Norway Chess; investeringsbeløpet er ikke offentliggjort.`,
+      description: `[Pillage 2](${PILLAGE2_2025}) hadde verdier tilsvarende 483 millioner kroner ved utgangen av 2025, ifølge E24. [Pillage 3](${PILLAGE3_2025}) hadde bokført egenkapital på 168,4 millioner kroner. Chess Mates er en betydelig eier i Norway Chess; investeringsbeløpet er ikke offentliggjort.`,
     },
     {
       category: "aksjer",
-      description: `Pillage 3 hadde aksjer og andre investeringer verdsatt til omtrent 223 millioner kroner i 2024, ifølge [E24](${E24_PILLAGE3}). Bokført porteføljeverdi er ikke det samme som personlig formue.`,
+      description: `Pillage 3 hadde en aksjeportefølje på omtrent 367 millioner kroner ved utgangen av 2025, ifølge [Finansavisen](${PILLAGE3_PORTFOLIO}). Bokført porteføljeverdi er ikke det samme som personlig formue.`,
     },
   ],
   ownershipVsControl:
@@ -359,7 +395,7 @@ Manchester City har ikke offentliggjort lønnen. Tallene bygger derfor på estim
     {
       myth: "Alle milliardene er fotballønn på konto.",
       reality:
-        "Kapital-anslaget er et medieanslag på samlet formue. Fast klubblønn og Forbes-inntektene er andre størrelser, og alle tre er før skatt, kostnader og agenthonorarer.",
+        "Kapital-anslaget inkluderer nåverdien av fremtidige inntekter etter beregnede skatter og kostnader. Lønns- og Forbes-anslagene er brutto inntekter, ikke formue.",
     },
     {
       myth: "Nike-avtalen har en offentlig bekreftet verdi.",
@@ -395,7 +431,7 @@ Manchester City har ikke offentliggjort lønnen. Tallene bygger derfor på estim
     {
       question: "Hvor mye tjener Haaland i året?",
       answer:
-        "Den faste klubblønnen er anslått til omtrent 339 millioner kroner i året. Forbes anslår den samlede årsinntekten fra fotball, bonuser, sponsorer og andre kommersielle aktiviteter til 80 millioner dollar.",
+        "Den faste klubblønnen er anslått til omtrent 339 millioner kroner i året. Forbes anslår samlet inntekt for 2026/27 til 85 millioner dollar før skatt og agenthonorarer.",
     },
     {
       question: "Hvor mye tjener Haaland per sekund?",
@@ -405,7 +441,7 @@ Manchester City har ikke offentliggjort lønnen. Tallene bygger derfor på estim
     {
       question: "Hvor stor formue har Haaland?",
       answer:
-        "Kapital anslo formuen til omtrent 4,1 milliarder kroner i 2025. Dette er et medieanslag og ikke en offentlig bekreftet nettoformue.",
+        "Kapital anslo formuen til 4,3 milliarder kroner i september 2026. Anslaget inkluderer nåverdien av forventede fremtidige inntekter til 2034 og er ikke en bekreftet nettoformue.",
     },
     {
       question: "Hvor lenge varer Haalands kontrakt?",
@@ -414,10 +450,20 @@ Manchester City har ikke offentliggjort lønnen. Tallene bygger derfor på estim
     {
       question: "Hvor mye tjener Haaland på YouTube?",
       answer:
-        "De faktiske YouTube-inntektene er ikke offentliggjort. Kanalen hadde omtrent 4,36 millioner abonnenter og 218 millioner visninger i august 2026, men visningstall alene gir ikke grunnlag for et presist inntektsanslag.",
+        "De faktiske YouTube-inntektene er ikke offentliggjort. Kanalen hadde omtrent 4,66 millioner abonnenter og 264 millioner visninger ved kontroll 8. desember 2026, men visningstall alene gir ikke grunnlag for et presist inntektsanslag.",
     },
   ],
   sources: [
+    { label: "Capology: estimert klubblønn 2026/27", url: CAPOLOGY, tier: "tertiary" },
+    { label: "Forbes: inntektsprognose 2026/27", url: FORBES_SOCCER, tier: "tertiary" },
+    { label: "Kapital: formuesanslag og metode 2026", url: KAPITAL_2026, tier: "tertiary" },
+    { label: "E24: Pillage 2, 2025", url: PILLAGE2_2025, tier: "tertiary" },
+    { label: "Proff: Pillage 3, 2025", url: PILLAGE3_2025, tier: "tertiary" },
+    { label: "Finansavisen: aksjeportefølje 2025", url: PILLAGE3_PORTFOLIO, tier: "tertiary" },
+    { label: "E24: York Promotions, 2025", url: YORK, tier: "tertiary" },
+    { label: "VG: skattelistene for 2025", url: TAX, tier: "tertiary" },
+    { label: "Digital Creators: kanalstatistikk", url: YOUTUBE_STATS, tier: "tertiary" },
+    { label: "Total Chess: pilotturneringen 2026", url: CHESS_PILOT, tier: "secondary" },
     {
       label: "Manchester City: spillerprofil",
       url: CITY_PROFILE,
@@ -480,7 +526,7 @@ Manchester City har ikke offentliggjort lønnen. Tallene bygger derfor på estim
       tier: "tertiary",
     },
   ],
-  lastVerified: "2026-08-27",
+  lastVerified: "2026-12-08",
   relatedLinks: [
     haalandKygoJoRelatedLink,
     { label: "Kygo", href: "/formuesbyggere/kygo" },
