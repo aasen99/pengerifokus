@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { HaalandAd } from "@/components/seo/HaalandAd";
 import {
   BUILD_TYPE_LABELS,
   FORMUESBYGGERE_TITLE,
@@ -123,6 +124,8 @@ export function FormuesbyggerProfile({
             </p>
           ))}
         </section>
+
+        {article.slug === "erling-haaland" && <HaalandAd />}
 
         {article.bodySections && article.bodySections.length > 0 && (
           <FormuesbyggerBodySections
