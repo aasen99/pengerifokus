@@ -54,7 +54,7 @@ export const omPage = {
       paragraphs: [
         "Vi bruker valgfri Google Analytics for å forstå hvordan nettstedet brukes. Du kan endre valget via informasjonskapselinnstillingene i bunnteksten.",
         "På sider med Google AdSense kan Google og annonsepartnere behandle informasjon, blant annet informasjonskapsler og enhetsopplysninger, for å vise og måle annonser. Annonsevalg håndteres separat gjennom Googles samtykkeløsning. Du kan endre disse valgene via personvern- og informasjonskapselinnstillingene som følger annonseløsningen.",
-        "Les mer om [hvordan Google bruker informasjon fra nettsteder som benytter Googles tjenester](https://policies.google.com/technologies/partner-sites?hl=no).",
+        "Les mer i våre [personvernregler](/personvern).",
       ],
     },
     {
