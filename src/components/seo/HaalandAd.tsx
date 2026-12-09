@@ -3,7 +3,6 @@
 import { useEffect, useRef, useState } from "react";
 
 const client = "ca-pub-3258210332401107";
-const scriptId = "pengerifokus-adsense";
 
 type AdSenseWindow = Window & { adsbygoogle?: Record<string, never>[] };
 
@@ -23,22 +22,7 @@ export function HaalandAd() {
     // preference is separate and must not be treated as advertising consent.
     // Auto ads must be disabled in AdSense before enabling this manual pilot.
     const adsWindow = window as AdSenseWindow;
-    let script = document.getElementById(scriptId) as HTMLScriptElement | null;
-    const onScriptError = () => setFailed(true);
-    if (!script) {
-      script = document.createElement("script");
-      script.id = scriptId;
-      script.async = true;
-      script.crossOrigin = "anonymous";
-      script.src =
-        "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=" +
-        client;
-      script.addEventListener("error", onScriptError, { once: true });
-      document.head.appendChild(script);
-    } else {
-      script.addEventListener("error", onScriptError, { once: true });
-    }
-
+    // The async script is rendered with the page, rather than injected after hydration.
     try {
       if (ad.dataset.requested !== "true") {
         ad.dataset.requested = "true";
@@ -47,13 +31,15 @@ export function HaalandAd() {
     } catch {
       setFailed(true);
     }
-    return () => script.removeEventListener("error", onScriptError);
   }, [enabled]);
 
-  if (!enabled || failed) return null;
+  if (!enabled) return null;
 
   return (
-    <aside data-ad-pilot="pif-haaland"
+    <>
+      {/* React 19 hoists this async script to the document head. Keep it on the pilot route only. */}
+      <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3258210332401107" crossOrigin="anonymous" />
+      {!failed && <aside data-ad-pilot="pif-haaland"
       aria-label="Annonse"
       className="w-full min-w-0 border-y border-stone-100 py-3 [&:has(ins[data-ad-status=unfilled])]:hidden"
     >
@@ -62,10 +48,13 @@ export function HaalandAd() {
       <ins
         ref={adRef}
         className="adsbygoogle"
-        style={{ display: "block", width: "100%", maxWidth: 970, height: 90, margin: "0 auto" }}
+        style={{ display: "block", minHeight: 90 }}
         data-ad-client={client}
         data-ad-slot={slot}
+        data-ad-format="auto"
+        data-full-width-responsive="true"
       />
-    </aside>
+    </aside>}
+    </>
   );
 }
