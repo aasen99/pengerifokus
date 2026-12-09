@@ -516,12 +516,12 @@ const baseFormuesbyggere: Formuesbygger[] = [
     buildType: "idrett-underholdning",
     tagline:
       "Fotballspiller med anslått klubblønn, samlede inntekter og formue som tre ulike størrelser.",
-    wealthEstimate: kapitalEstimate("4,1"),
+    wealthEstimate: { ...kapitalEstimate("4,3", "2026"), sourceUrl: "https://www.finansavisen.no/finans/2026/09/16/8378732/norges-400-rikeste-daehlie-blir-som-en-narvesen-kiosk-sammenlignet-med-haaland" },
     wealthContext:
-      "Lønn, samlet inntekt og formue er tre forskjellige størrelser. Kapital-anslag 2025. Forbes-inntektsanslag gjelder 2025–2026.",
+      "Lønn, samlet inntekt og formue er tre forskjellige størrelser. Kapital-anslag 2026 inkluderer nåverdien av fremtidige inntekter. Forbes-prognose for 2026/27.",
     searchTerms: ["Kygo Jo", "Flow Kingz", "Lyng"],
     createdAt: "2026-08-11",
-    updatedAt: "2026-08-27",
+    updatedAt: "2026-12-08",
   },
   {
     id: "fb-n20",
