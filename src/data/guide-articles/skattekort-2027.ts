@@ -116,6 +116,13 @@ export const skattekort2027: Omit<GuideArticleContent, "readTimeMinutes"> = {
       "tip": "Ikke send skattekortet eller innloggingsopplysninger til andre. Gå direkte til skatteetaten.no."
     },
     {
+      "heading": "Du kan endre skattekortet når som helst",
+      "paragraphs": [
+        "Har økonomien din endret seg underveis i året, eller oppdager du at du har lagt inn feil opplysninger? Det er enkelt å rette opp. Du trenger verken å kontakte HR, lønningskontoret eller nærmeste leder for å endre skattekortet. Logg inn hos Skatteetaten, oppdater opplysningene og send inn endringen. Arbeidsgiveren henter automatisk det nye skattekortet.",
+        "Skattekortet er ikke en beslutning du tar én gang i året. Det skal følge utviklingen i økonomien din. Sjekk gjerne neste lønnsslipp for å se at det nye trekket er tatt i bruk."
+      ]
+    },
+    {
       "heading": "Gjør skattekortet til en fast økonomirutine",
       "paragraphs": [
         "En kontroll i desember er en god start, men ingen vet sikkert hva resten av året bringer. Se på kortet igjen etter lønnsoppgjøret, ved jobbskifte eller når du tar opp eller nedbetaler større lån.",
