@@ -1,5 +1,4 @@
 import Link from "next/link";
-import { HaalandAd } from "@/components/seo/HaalandAd";
 import {
   BUILD_TYPE_LABELS,
   FORMUESBYGGERE_TITLE,
@@ -125,7 +124,7 @@ export function FormuesbyggerProfile({
           ))}
         </section>
 
-        {article.slug === "erling-haaland" && <HaalandAd />}
+        {/* Haaland ad temporarily disabled pending AdSense approval. Re-enable HaalandAd after approval. */}
 
         {article.bodySections && article.bodySections.length > 0 && (
           <FormuesbyggerBodySections
