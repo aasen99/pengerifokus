@@ -6,7 +6,6 @@ export const internasjonaleFormuesbyggerArtikler = {
     slug: "warren-buffett",
     seoAngle: "Hva kan vi lære av Warren Buffett?",
     seoTitle: "Warren Buffett – formue, investeringer og arven etter orakelet fra Omaha",
-    readTimeMinutes: 8,
     factCards: [
       { label: "Årlig avkastning", value: "19,7 %", note: "Berkshire, 1965–2025" },
       { label: "Ved roret", value: "60 år", note: "Kontroll fra 1965, CEO til utgangen av 2025" },
