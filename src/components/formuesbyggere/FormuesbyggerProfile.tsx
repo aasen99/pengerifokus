@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { BuffettCompoundCalculator } from "./BuffettCompoundCalculator";
 import { HaalandAd } from "@/components/seo/HaalandAd";
 import {
   BUILD_TYPE_LABELS,
@@ -65,6 +66,7 @@ export function FormuesbyggerProfile({
   article,
   related,
 }: FormuesbyggerProfileProps) {
+  const isBuffett = article.slug === "warren-buffett";
   const quotes = getProfileQuotes(article.quotes);
   const linkOrdbok = createOrdbokLinker(3);
   const withTerms = (text: string) => renderTextWithLinks(linkOrdbok(text));
@@ -85,22 +87,33 @@ export function FormuesbyggerProfile({
         ← Tilbake til {FORMUESBYGGERE_TITLE.toLowerCase()}
       </Link>
 
-      <header className="mt-3 border-b border-stone-200 pb-6">
+      <header className={`mt-3 border-b border-stone-200 pb-6 ${isBuffett ? "grid gap-6 sm:grid-cols-[1fr_11rem] sm:items-center" : ""}`}>
+        <div>
         <div className="mb-2 flex flex-wrap gap-1.5">
           <Tag variant="accent">{REGION_LABELS[profile.region]}</Tag>
           <Tag>{INDUSTRY_LABELS[profile.industry]}</Tag>
           <Tag variant="muted">{BUILD_TYPE_LABELS[profile.buildType]}</Tag>
         </div>
-        {!article.pageTitle && (
+        {isBuffett && <p className="mt-4 text-sm font-semibold text-orange-700">Investeringslegenden fra Omaha</p>}
+        {!article.pageTitle && !isBuffett && (
           <p className="text-sm font-medium text-orange-700">{article.seoAngle}</p>
         )}
-        <h1 className="mt-1 text-2xl font-bold tracking-tight text-stone-900 sm:text-3xl">
+        <h1 className={`mt-1 font-bold tracking-tight text-stone-900 ${isBuffett ? "text-4xl sm:text-5xl" : "text-2xl sm:text-3xl"}`}>
           {article.pageTitle ?? profile.name}
         </h1>
         <FormuesbyggerLifecycle profile={profile} className="mt-2" />
         <p className="mt-2 text-sm text-stone-500">
           {article.readTimeMinutes} min lesetid
         </p>
+        {isBuffett && <p className="mt-4 max-w-prose leading-relaxed text-stone-600">Fra et tekstilselskap i krise til et av USAs største konglomerater. Historien om Warren Buffett er også historien om tålmodighet, eierskap og seks tiår med kapitalallokering.</p>}
+        </div>
+        {isBuffett && (
+          <figure className="w-full max-w-48 sm:max-w-none">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src="https://upload.wikimedia.org/wikipedia/commons/d/d4/Warren_Buffett_at_the_2015_SelectUSA_Investment_Summit_%28cropped%29.jpg" alt="Warren Buffett under SelectUSA Investment Summit i 2015" width={818} height={1090} className="aspect-[3/4] w-full rounded-xl object-cover grayscale" referrerPolicy="no-referrer" />
+            <figcaption className="mt-2 text-xs leading-relaxed text-stone-500">Foto: USA International Trade Administration, 2015. <a href="https://commons.wikimedia.org/wiki/File:Warren_Buffett_at_the_2015_SelectUSA_Investment_Summit_(cropped).jpg" className="underline">Wikimedia Commons</a> · <a href="https://creativecommons.org/publicdomain/mark/1.0/" className="underline">Public domain</a>. Beskåret, vist i svart-hvitt.</figcaption>
+          </figure>
+        )}
       </header>
 
       {showFactCards ? (
@@ -126,6 +139,29 @@ export function FormuesbyggerProfile({
         </section>
 
         {article.slug === "erling-haaland" && <HaalandAd />}
+
+        {isBuffett && (
+          <>
+            <section className="rounded-xl border border-stone-200 bg-white p-5 sm:p-6">
+              <h2 className="text-lg font-semibold text-stone-900">Avkastningen som skrev historie</h2>
+              <p className="mt-2 text-sm text-stone-600">Gjennomsnittlig geometrisk årlig avkastning, 1965–2025</p>
+              <div className="mt-5 space-y-4">
+                {[{ name: "Berkshire Hathaway", value: "19,7 %", width: "98.5%", color: "bg-orange-600" }, { name: "S&P 500 med utbytte", value: "10,5 %", width: "52.5%", color: "bg-stone-400" }].map(item => (
+                  <div key={item.name}>
+                    <div className="flex items-baseline justify-between gap-3 text-sm font-medium text-stone-900"><span>{item.name}</span><span className="tabular-nums">{item.value}</span></div>
+                    <div className="mt-2 h-3 overflow-hidden rounded-full bg-stone-100"><div className={`h-full rounded-full ${item.color}`} style={{ width: item.width }} /></div>
+                  </div>
+                ))}
+              </div>
+              <div className="mt-6 grid gap-4 border-t border-stone-200 pt-5 sm:grid-cols-2">
+                <div><p className="text-2xl font-bold tabular-nums text-stone-900">6 099 294 %</p><p className="text-sm text-stone-600">Berkshires samlede kursøkning</p></div>
+                <div><p className="text-2xl font-bold tabular-nums text-stone-900">46 061 %</p><p className="text-sm text-stone-600">S&P 500 samlet, med utbytte</p></div>
+              </div>
+              <p className="mt-4 text-xs leading-relaxed text-stone-500">Samlet avkastning fra utgangen av 1964 til utgangen av 2025, i USD. Berkshire måles som markedsverdi per aksje. Historisk avkastning er ingen garanti. Kilde: <a className="text-orange-700 underline" href="https://www.berkshirehathaway.com/2025ar/2025ar.pdf#page=24">Berkshire Hathaways årsrapport 2025, side 20</a>.</p>
+            </section>
+            <BuffettCompoundCalculator />
+          </>
+        )}
 
         {article.bodySections && article.bodySections.length > 0 && (
           <FormuesbyggerBodySections
