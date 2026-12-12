@@ -21,6 +21,7 @@ import { trippelTrumf } from "./trippel-trumf";
 import { rentemoteSeptember2026 } from "./rentemote-september-2026";
 import { statsbudsjettet2027 } from "./statsbudsjettet-2027";
 import { halvSkatt } from "./halv-skatt";
+import { skattekort2027 } from "./skattekort-2027";
 import { bsuEllerFond } from "./bsu-eller-fond";
 import { spareIFondEllerBetaleNedBoliglan } from "./spare-i-fond-eller-betale-ned-boliglan";
 import { trumfVsCoop } from "./trumf-vs-coop";
@@ -40,6 +41,7 @@ function withReadTime(
  * Nye artikler legges til i guideArticles og får egen slug.
  */
 const guideArticles: Record<string, GuideArticleContent> = {
+  "skattekort-2027": withReadTime(skattekort2027),
   "penni-den-store-utfordreren": withReadTime(penniDenStoreUtfordreren),
   "rentemote-september-2026": withReadTime(rentemoteSeptember2026),
   "statsbudsjettet-2027": withReadTime(statsbudsjettet2027),
