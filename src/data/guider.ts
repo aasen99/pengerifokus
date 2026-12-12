@@ -6,6 +6,26 @@
  */
 export const guider: Guide[] = [
   {
+    "id": "guide-26",
+    "slug": "skattekort-2027",
+    "status": "published",
+    "featured": true,
+    "title": "Skattekortet 2027 – Skatteetaten kan ikke spå fremtiden din",
+    "description": "Skattekortet for 2027 kommer 15. desember. Se hva du må sjekke, hvordan du endrer inntekt og fradrag, og hvordan du kan unngå uventet restskatt.",
+    "category": "Skatt",
+    "tags": [
+      "skattekort 2027",
+      "endre skattekort",
+      "skattetrekk",
+      "restskatt",
+      "tabelltrekk",
+      "prosenttrekk",
+      "rentefradrag"
+    ],
+    "createdAt": "2026-12-12",
+    "updatedAt": "2026-12-12"
+  },
+  {
     id: "guide-25",
     slug: "penni-den-store-utfordreren",
     status: "published",
