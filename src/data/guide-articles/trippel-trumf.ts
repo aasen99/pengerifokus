@@ -33,7 +33,7 @@ const checkedLabel = formatCheckedAt(TRIPPEL_TRUMF_CHECKED_AT);
 const shortAnswer = next
   ? next.status === "expected"
     ? `Neste forventede Trippel-Trumf er ${next.label}. Datoen er basert på historisk mønster og er ikke offisielt bekreftet av Trumf ennå. Sjekk alltid [Trumfs egen side](https://www.trumf.no/trippel-trumf) før du planlegger storhandelen.`
-    : `Neste Trippel-Trumf er bekreftet til ${next.label}. Datoen er annonsert i KIWI og SPAR sine kundeaviser for uke 49. Sjekk [Trumfs egen side](https://www.trumf.no/trippel-trumf) for vilkår.`
+    : `Neste Trippel-Trumf er bekreftet til ${next.label}. Datoen er annonsert i SPARs kundeavis for uke 51–52. Sjekk [Trumfs egen side](https://www.trumf.no/trippel-trumf) for vilkår.`
   : "Ingen kommende Trippel-Trumf-dato er registrert her akkurat nå. Følg [trumf.no/trippel-trumf](https://www.trumf.no/trippel-trumf) og Trumf-appen for neste kunngjøring.";
 
 export const trippelTrumf: Omit<GuideArticleContent, "readTimeMinutes"> = {
@@ -112,7 +112,7 @@ export const trippelTrumf: Omit<GuideArticleContent, "readTimeMinutes"> = {
       answer: next
         ? next.status === "expected"
           ? `Neste forventede dato er ${next.label}. Trumf bekrefter vanligvis dagen med kort varsel, så sjekk trumf.no eller appen før du handler.`
-          : `Neste bekreftede dato er ${next.label}. KIWI og SPAR har annonsert kampanjen i kundeavisene for uke 49.`
+          : `Neste bekreftede dato er ${next.label}. SPAR har annonsert kampanjen i kundeavisen for uke 51–52.`
         : "Vi har ingen kommende dato i oversikten akkurat nå. Følg Trumf-appen og trumf.no.",
     },
     {
@@ -137,6 +137,7 @@ export const trippelTrumf: Omit<GuideArticleContent, "readTimeMinutes"> = {
     },
   ],
   sources: [
+    { label: "SPAR: Kundeavis uke 51–52 (17. desember)", url: "https://spar.no/filer/292bd27da57e959d36abae81a10e16bd90d24d6c" },
     { label: "KIWI: Kundeavis uke 49 (3. desember)", url: "https://kiwi.no/filer/f83b0b51469f29c5b2d9d8c42068ef89093392a2" },
     { label: "SPAR: Kundeavis uke 49 (3. desember)", url: "https://spar.no/filer/be8504e969052fb169e82c7cc351d9dcfe2e56b9" },
     { label: "Kredittkort360: historiske Trippel-Trumf-datoer", url: "https://kredittkort360.com/guide/trippeltrumf/" },
