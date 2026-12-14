@@ -404,7 +404,7 @@ export const guider: Guide[] = [
       "dagligvarer",
     ],
     createdAt: "2026-09-07",
-    updatedAt: "2026-12-02",
+    updatedAt: "2026-12-14",
   },
   {
     id: "guide-12",
