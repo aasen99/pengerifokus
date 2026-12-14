@@ -15,7 +15,7 @@ export interface TrippelTrumfDate {
  * Forventede datoer følger historisk ukemønster og er ikke offisielle.
  * Oppdater når Trumf bekrefter neste dato på https://www.trumf.no/trippel-trumf
  */
-export const TRIPPEL_TRUMF_CHECKED_AT = "2026-12-02";
+export const TRIPPEL_TRUMF_CHECKED_AT = "2026-12-14";
 
 export const trippelTrumfDates2026: TrippelTrumfDate[] = [
   { date: "2026-01-15", label: "15. januar 2026", status: "completed" },
@@ -64,8 +64,14 @@ export const trippelTrumfDates2026: TrippelTrumfDate[] = [
   {
     date: "2026-12-03",
     label: "3. desember 2026",
+    status: "completed",
+    note: "Uke 49",
+  },
+  {
+    date: "2026-12-17",
+    label: "17. desember 2026",
     status: "confirmed",
-    note: "Uke 49 · bekreftet i KIWI og SPAR sine kundeaviser",
+    note: "Uke 51 · ekstra dag før jul · bekreftet i SPARs kundeavis",
   },
 ];
 
