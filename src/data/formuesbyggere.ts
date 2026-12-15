@@ -582,18 +582,18 @@ const baseFormuesbyggere: Formuesbygger[] = [
     industry: "musikk",
     buildType: "merkevare",
     tagline:
-      "DJ og produsent med dokumentert egenkapital i Kygo AS, og separat selskapsverdi i Palm Tree Crew.",
+      "DJ og produsent med 166,5 mill. kr i skattemessig nettoformue i 2025 og medeierskap i Palm Tree Crew.",
     wealthEstimate: documentedNokMillEstimate(
-      "154",
+      "166,5",
       "2025",
-      "Kygo AS-regnskap (E24)",
-      "https://e24.no/naeringsliv/i/vr924p/kygo-tok-ut-29-millioner-i-utbytte",
+      "Skattelistene 2025 (Finansavisen)",
+      "https://www.finansavisen.no/skatt/2026/12/02/8400139/skattelistene-disse-tjente-mest-i-bergen",
     ),
     wealthContext:
-      "Bokført egenkapital i Kygo AS (153,8 mill.), ikke samlet privat formue. Palm Tree Crew ble verdsatt til 215 mill. USD i 2025; det er selskapsverdi, ikke hans eierandel.",
+      "Skattemessig nettoformue i 2025, ikke privat markedsformue. Skattemessig inntekt var 59,9 mill. kr. Kygo AS hadde 153,8 mill. i bokført egenkapital; Palm Tree Crew ble verdsatt til 215 mill. USD i 2025. Tallene skal ikke summeres.",
     searchTerms: ["Kyrre Gørvell-Dahll", "Kyrre", "Palm Tree Crew", "Kygo Jo"],
     createdAt: "2026-08-28",
-    updatedAt: "2026-08-28",
+    updatedAt: "2026-12-15",
   },
   {
     id: "fb-n24",

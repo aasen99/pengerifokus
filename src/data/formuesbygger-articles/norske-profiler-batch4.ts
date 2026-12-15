@@ -151,7 +151,7 @@ export const norskeProfilerBatch4 = {
     seoAngle: "Kygo formue: Kygo AS vs Palm Tree Crew",
     seoTitle: "Kygo formue: Kygo AS vs Palm Tree Crew",
     metaDescription:
-      "Kygo AS hadde 153,8 mill. kr i egenkapital i 2025. Palm Tree Crew ble verdsatt til 215 mill. USD. Slik skiller utbytte, selskapsverdi og privat formue seg.",
+      "Kygo hadde 166,5 mill. kr i skattbar formue og 59,9 mill. i inntekt i 2025. Se nye skattelister, Kygo AS og verdien av Palm Tree Crew.",
     seoKeywords: [
       "Kygo formue",
       "Kyrre Gørvell-Dahll formue",
@@ -160,9 +160,11 @@ export const norskeProfilerBatch4 = {
       "Palm Tree Crew verdi",
       "Kygo selskaper",
       "Kygo alder",
+      "Kygo inntekt 2025",
+      "Kygo skattelister 2025",
     ],
     shortAnswer:
-      "Kygo, egentlig Kyrre Gørvell-Dahll, har dokumentert formue i det norske selskapet Kygo AS og en separat amerikansk virksomhet i Palm Tree Crew. Kygo AS hadde 153,8 millioner kroner i egenkapital ved utgangen av 2025, etter 29 millioner i tilleggsutbytte. Det er bokført selskapsegenkapital, ikke et Kapital 400-anslag for hele privatøkonomien. Palm Tree Crew, grunnlagt i 2018 med manager Myles Shear, ble i september 2025 verdsatt til 215 millioner dollar da WME ledet en kapitalinnhenting på 20 millioner dollar. Selskapsverdi er ikke det samme som Kygos eierandel, og eierandelen er ikke offentlig i detalj.",
+      "Kygo (Kyrre Gørvell-Dahll) hadde en skattemessig nettoformue på 166,5 millioner kroner og en skattemessig inntekt på 59,9 millioner kroner i 2025, ifølge skattelistene publisert 2. desember 2026. Han var nummer tre på inntektslisten i Bergen. Skattemessig nettoformue er ikke det samme som samlet markedsformue, og nettoinntekt er ikke det samme som lønn eller global omsetning. Kygo AS hadde 153,8 millioner kroner i egenkapital ved utgangen av 2025, etter 29 millioner i tilleggsutbytte. Det er bokført selskapsegenkapital, ikke et Kapital 400-anslag for hele privatøkonomien. Palm Tree Crew, grunnlagt i 2018 med manager Myles Shear, ble i september 2025 verdsatt til 215 millioner dollar da WME ledet en kapitalinnhenting på 20 millioner dollar. Selskapsverdi er ikke det samme som Kygos eierandel, og eierandelen er ikke offentlig i detalj.",
     timeline: [
       {
         date: "11. sep. 1991",
@@ -193,6 +195,11 @@ export const norskeProfilerBatch4 = {
         title: "Kygo AS: 153,8 mill. i egenkapital",
         description:
           "E24: driftsinntekter 23,9 millioner, tilleggsutbytte 29 millioner, egenkapital 153,8 millioner, ned fra 171,4 millioner. Utbytte er uttak, ikke selskapsverdi.",
+      },
+      {
+        date: "2. des. 2026",
+        title: "Skattelistene 2025: 166,5 mill. i formue",
+        description: "Skattemessig nettoformue 166,5 millioner kroner og nettoinntekt 59,9 millioner kroner. Tallene kan ikke legges oppå egenkapitalen i Kygo AS eller verdsettelsen av Palm Tree Crew.",
       },
     ],
     wealthSources: [
@@ -247,6 +254,16 @@ export const norskeProfilerBatch4 = {
     ],
     sources: [
       {
+        label: "Finansavisen: Skattelistene for Bergen 2025 (2. desember 2026)",
+        url: "https://www.finansavisen.no/skatt/2026/12/02/8400139/skattelistene-disse-tjente-mest-i-bergen",
+        tier: "tertiary",
+      },
+      {
+        label: "Skatteetaten: Hva skattelistene viser",
+        url: "https://www.skatteetaten.no/nn/skjema/sok-i-skattelistene/",
+        tier: "primary",
+      },
+      {
         label: "Store norske leksikon: Kygo",
         url: "https://snl.no/Kygo",
         tier: "primary",
@@ -262,7 +279,7 @@ export const norskeProfilerBatch4 = {
         tier: "tertiary",
       },
     ],
-    lastVerified: "2026-08-28",
+    lastVerified: "2026-12-15",
     relatedLinks: [
       { label: "Kygo Jo", href: "/formuesbyggere/erling-haaland/kygo-jo" },
       { label: "Erling Braut Haaland", href: "/formuesbyggere/erling-haaland" },
