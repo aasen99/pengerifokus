@@ -1,3 +1,5 @@
+import { getOrdbokHref } from "./ordbok-topics";
+
 export interface OrdbokInlineTerm {
   slug: string;
   pattern: RegExp;
@@ -37,7 +39,7 @@ function linkFirstTerm(
     if (!match) continue;
 
     const matched = match[0];
-    const replacement = `[${matched}](/ordbok/${term.slug})`;
+    const replacement = `[${matched}](${getOrdbokHref(term.slug)})`;
     result =
       result.slice(0, match.index) +
       replacement +

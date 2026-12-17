@@ -5,7 +5,7 @@ const SIFO_CALCULATOR_HREF = "/verktoy/sifo-kalkulator";
 export const sifoBudsjett: GuideArticleContent = {
   slug: "sifo-budsjett",
   intro:
-    "SIFOs referansebudsjett viser et nøkternt nivå for vanlige forbruksutgifter i norske husholdninger. Det er et nyttig sammenligningsgrunnlag, men ikke et komplett [budsjett](/ordbok/budsjett) for husholdningen.",
+    "SIFOs referansebudsjett viser et nøkternt nivå for vanlige forbruksutgifter i norske husholdninger. Det er et nyttig sammenligningsgrunnlag, men ikke et komplett [budsjett](/ordbok/formue-og-okonomi#budsjett) for husholdningen.",
   shortAnswer:
     "SIFO viser et nøkternt nivå for vanlige forbruksutgifter. Bolig, strøm, ferie, sparing og flere andre store utgifter er ikke med. Bruk derfor SIFO som sammenligning, ikke som et komplett budsjett.",
   topCta: {
@@ -21,7 +21,7 @@ export const sifoBudsjett: GuideArticleContent = {
         "Referansebudsjettet er et forbruksbudsjett, ikke et fullt livsopphold. De største postene mange sliter med i hverdagen, bolig og strøm, ligger utenfor.",
       ],
       bullets: [
-        "Bolig: husleie, renter, avdrag, [felleskostnader](/ordbok/felleskostnader) og vedlikehold",
+        "Bolig: husleie, renter, avdrag, [felleskostnader](/ordbok/bolig-og-lan#felleskostnader) og vedlikehold",
         "Strøm og andre faste boutgifter",
         "Forsikring, lån, sparing og investering",
         "Alkohol, tobakk, feriereiser og kostbare hobbyer",

@@ -77,7 +77,7 @@ export default function ProsentkalkulatorPage() {
           { label: "Prosentregning (guide)", href: "/guider/prosentregning" },
           { label: "Prosentøkning-kalkulator", href: "/verktoy/prosentokning" },
           { label: "Prosentnedgang-kalkulator", href: "/verktoy/prosentnedgang" },
-          { label: "Prosent i ordboken", href: "/ordbok/prosent" },
+          { label: "Prosent i ordboken", href: "/ordbok/formue-og-okonomi#prosent" },
         ]}
       />
     </div>

@@ -6,6 +6,7 @@ import { HubCrossLinks } from "@/components/seo/HubCrossLinks";
 import { HubPageSeo } from "@/components/seo/HubPageSeo";
 import { FORMUESBYGGERE_TITLE } from "@/data/formuesbyggere-labels";
 import { getOrdbok } from "@/lib/content";
+import { getOrdbokHref, getOrdbokTopicEntries, ordbokTopics } from "@/lib/ordbok-topics";
 import { sortOrdbokEntries } from "@/lib/ordbok";
 import { createPageMetadata } from "@/lib/seo";
 
@@ -55,14 +56,14 @@ export default async function OrdbokPage({ searchParams }: OrdbokPageProps) {
         path="/ordbok"
         items={entries.map((entry) => ({
           name: entry.term,
-          path: `/ordbok/${entry.slug}`,
+          path: getOrdbokHref(entry.slug),
           description: entry.definition,
         }))}
       />
 
       <PageHeader
         title="Ordbok"
-        description="Forklaringer på økonomiske begreper, kort og tydelig. Hvert begrep har egen side du kan lenke til og dele."
+        description="Forklaringer på økonomiske begreper, med praktiske eksempler. Bla etter tema eller søk etter et bestemt begrep."
       />
 
       <p className="mb-6 text-sm text-stone-600">
@@ -76,12 +77,22 @@ export default async function OrdbokPage({ searchParams }: OrdbokPageProps) {
         .
       </p>
 
-      <OrdbokList entries={entries} initialQuery={query} />
+      <nav aria-label="Ordbokens temaer" className="mb-8 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+        {ordbokTopics.map((topic) => (
+          <Link key={topic.slug} href={`/ordbok/${topic.slug}`} className="rounded-xl border border-stone-200 bg-white p-4 hover:border-orange-300">
+            <h2 className="font-semibold text-stone-900">{topic.title}</h2>
+            <p className="mt-1 text-sm leading-snug text-stone-600">{topic.description}</p>
+            <p className="mt-2 text-xs font-medium text-orange-700">{getOrdbokTopicEntries(topic).length} begreper →</p>
+          </Link>
+        ))}
+      </nav>
+
+      <OrdbokList entries={entries} entryLinks={Object.fromEntries(entries.map((entry) => [entry.slug, getOrdbokHref(entry.slug)]))} initialQuery={query} />
 
       <HubCrossLinks
         links={[
           { href: "/guider", label: "Guider" },
-          { href: "/ordbok/prosent", label: "Prosent" },
+          { href: "/ordbok/formue-og-okonomi#prosent", label: "Prosent" },
           { href: "/formuesbyggere", label: FORMUESBYGGERE_TITLE },
         ]}
       />

@@ -1,4 +1,5 @@
 import type { NextConfig } from "next";
+import { ordbokRedirects } from "./src/lib/ordbok-topics";
 
 const nextConfig: NextConfig = {
   turbopack: {
@@ -6,6 +7,7 @@ const nextConfig: NextConfig = {
   },
   async redirects() {
     return [
+      ...ordbokRedirects,
       {
         source: "/kombinasjoner",
         destination: "/fordeler",

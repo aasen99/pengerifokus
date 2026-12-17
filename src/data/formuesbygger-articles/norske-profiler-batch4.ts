@@ -285,7 +285,7 @@ export const norskeProfilerBatch4 = {
       { label: "Erling Braut Haaland", href: "/formuesbyggere/erling-haaland" },
       { label: "Rihanna", href: "/formuesbyggere/rihanna" },
       { label: "Taylor Swift", href: "/formuesbyggere/taylor-swift" },
-      { label: "Utbytte i ordboken", href: "/ordbok/utbytte" },
+      { label: "Utbytte i ordboken", href: "/ordbok/sparing-og-investering#utbytte" },
     ],
   }),
 

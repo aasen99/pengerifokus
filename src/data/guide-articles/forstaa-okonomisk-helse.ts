@@ -48,6 +48,6 @@ export const forstaaOkonomiskHelse: GuideArticleContent = {
   relatedLinks: [
     { label: "Bygg bufferkonto", href: "/guider/bygg-bufferkonto" },
     { label: "Betal ned dyr gjeld", href: "/guider/betal-ned-dyr-gjeld" },
-    { label: "Bufferkonto i ordboken", href: "/ordbok/bufferkonto" },
+    { label: "Bufferkonto i ordboken", href: "/ordbok/sparing-og-investering#bufferkonto" },
   ],
 };

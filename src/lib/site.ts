@@ -11,6 +11,7 @@ import { kygoJoArticle } from "@/data/kygo-jo";
 import { fordeler } from "@/data/fordeler";
 import { guider } from "@/data/guider";
 import { ordbok } from "@/data/ordbok";
+import { keepsOrdbokTermPage, ordbokTopics } from "@/lib/ordbok-topics";
 import { verktoy } from "@/data/verktoy";
 import { formuesbyggere } from "@/data/formuesbyggere";
 import { tilbud } from "@/data/tilbud";
@@ -71,7 +72,7 @@ const formuesbyggerRoutes: PublicRoute[] = getFormuesbyggerSlugs().map(
 );
 
 const ordbokRoutes: PublicRoute[] = ordbok
-  .filter((entry) => entry.status === "published")
+  .filter((entry) => entry.status === "published" && keepsOrdbokTermPage(entry.slug))
   .map((entry) => ({
     path: `/ordbok/${entry.slug}`,
     priority: 0.75,
@@ -162,6 +163,12 @@ export const publicRoutes: PublicRoute[] = [
     changeFrequency: "monthly",
     lastModified: hubLastModified.formuesbyggere,
   },
+  ...ordbokTopics.map((topic) => ({
+    path: `/ordbok/${topic.slug}`,
+    priority: 0.8,
+    changeFrequency: "monthly" as const,
+    lastModified: "2026-12-18",
+  })),
   ...ordbokRoutes,
   {
     path: "/formuesbyggere",

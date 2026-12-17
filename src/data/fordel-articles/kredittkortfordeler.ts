@@ -26,7 +26,7 @@ export const kredittkortfordeler: FordelArticleContent = {
     {
       heading: "Hva er kredittkortfordeler?",
       paragraphs: [
-        "Kredittkortfordeler er alt du får utover selve lånet: [bonuspoeng](/ordbok/bonuspoeng), [cashback](/ordbok/cashback), rabatter, forsikring og ekstratjenester. Utstederen finansierer ofte fordelene gjennom årsavgift, interchange-gebyr og rente fra kunder som ikke betaler hele fakturaen.",
+        "Kredittkortfordeler er alt du får utover selve lånet: [bonuspoeng](/ordbok/bonus-og-medlemsfordeler#bonuspoeng), [cashback](/ordbok/bonus-og-medlemsfordeler#cashback), rabatter, forsikring og ekstratjenester. Utstederen finansierer ofte fordelene gjennom årsavgift, interchange-gebyr og rente fra kunder som ikke betaler hele fakturaen.",
         "Fordelene er reelle, men de er designet for å belønne kunder som betaler i rute og handler mye. Bærer du saldo, kan renten fort koste mer enn bonusen er verdt.",
       ],
     },

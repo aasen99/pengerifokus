@@ -74,6 +74,6 @@ export const prosentregning: Omit<GuideArticleContent, "readTimeMinutes"> = {
     { label: "Prosentøkning-kalkulator", href: "/verktoy/prosentokning" },
     { label: "Prosentnedgang-kalkulator", href: "/verktoy/prosentnedgang" },
     { label: "Feriepengekalkulator", href: "/verktoy/feriepenge-kalkulator" },
-    { label: "Prosent i ordboken", href: "/ordbok/prosent" },
+    { label: "Prosent i ordboken", href: "/ordbok/formue-og-okonomi#prosent" },
   ],
 };

@@ -40,7 +40,7 @@ export default function LanetsReelleVerdiPage() {
 
       <p className="mt-8 text-sm text-stone-600">
         <Link
-          href="/ordbok/inflasjon"
+          href="/ordbok/formue-og-okonomi#inflasjon"
           className="font-medium text-orange-600 hover:text-orange-700"
         >
           Inflasjon

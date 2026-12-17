@@ -21,7 +21,7 @@ export const eieEllerLeieBolig: GuideArticleContent = {
     {
       heading: "Hvor lenge skal du bo der?",
       paragraphs: [
-        "Kjøp og salg av bolig koster penger. [Dokumentavgift](/ordbok/dokumentavgift), megler, flytting og andre engangskostnader får stor betydning når du ser på kort tidshorisont.",
+        "Kjøp og salg av bolig koster penger. [Dokumentavgift](/ordbok/bolig-og-lan#dokumentavgift), megler, flytting og andre engangskostnader får stor betydning når du ser på kort tidshorisont.",
         "På kort sikt trekker kjøps- og salgskostnader ofte i retning av leie. På lengre sikt får avdrag og eventuell boligprisvekst mer tid til å virke. Break-even kan komme tidlig, sent eller ikke i det hele tatt, avhengig av tallene.",
         "Break-even er tidspunktet der det ene alternativet går forbi det andre målt i anslått nettoformue. Det finnes ingen fast regel som gjelder for alle boliger og alle markeder.",
       ],

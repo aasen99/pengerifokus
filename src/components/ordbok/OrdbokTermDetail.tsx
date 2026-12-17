@@ -1,6 +1,8 @@
 import Link from "next/link";
 import { Tag } from "@/components/ui/Tag";
 import { RelatedLinks } from "@/components/ui/RelatedLinks";
+import { ordbokExamples } from "@/data/ordbok-examples";
+import { getOrdbokHref, getOrdbokTopicForTerm } from "@/lib/ordbok-topics";
 import type { OrdbokArticle, OrdbokEntry } from "@/types/content";
 
 interface OrdbokTermDetailProps {
@@ -14,6 +16,7 @@ export function OrdbokTermDetail({
   related,
   article,
 }: OrdbokTermDetailProps) {
+  const topic = getOrdbokTopicForTerm(entry.slug);
   return (
     <article>
       <Link
@@ -46,6 +49,18 @@ export function OrdbokTermDetail({
         )}
       </header>
 
+      {!article && ordbokExamples[entry.slug] && (
+        <section className="mt-6">
+          <h2 className="text-lg font-semibold text-stone-900">Eksempel</h2>
+          <p className="mt-2 leading-relaxed text-stone-600">{ordbokExamples[entry.slug]}</p>
+        </section>
+      )}
+      {topic && (
+        <p className="mb-6 mt-4 text-sm text-stone-600">
+          Se alle begrepene om{" "}
+          <Link href={`/ordbok/${topic.slug}`} className="font-medium text-orange-600 hover:underline">{topic.title.toLowerCase()}</Link>.
+        </p>
+      )}
       {article && (
         <div className="space-y-8">
           <section>
@@ -81,7 +96,7 @@ export function OrdbokTermDetail({
             <p className="mt-3 leading-relaxed text-stone-600">
               {article.versus.difference}{" "}
               <Link
-                href={`/ordbok/${article.versus.slug}`}
+                href={getOrdbokHref(article.versus.slug)}
                 className="font-medium text-orange-600 hover:text-orange-700"
               >
                 Les om {article.versus.term}
@@ -131,7 +146,7 @@ export function OrdbokTermDetail({
           title={`Flere i ${entry.category}`}
           links={related.map((item) => ({
             label: item.term,
-            href: `/ordbok/${item.slug}`,
+            href: getOrdbokHref(item.slug),
           }))}
           className="mt-8"
         />

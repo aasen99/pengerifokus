@@ -7,7 +7,7 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
-    "test": "node --import tsx --test src/lib/calculators/gjeldsbremsen.test.ts src/lib/calculators/lanets-reelle-verdi.test.ts src/lib/calculators/lane-kapasitet.test.ts src/lib/calculators/sifo.test.ts src/lib/tilbud.test.ts src/lib/calculators/bsu.test.ts src/lib/calculators/eie-leie.test.ts src/lib/calculators/feriepenger.test.ts src/lib/calculators/utleiebolig.test.ts src/lib/netthandel.test.ts",
+    "test": "node --import tsx --test src/lib/calculators/gjeldsbremsen.test.ts src/lib/calculators/lanets-reelle-verdi.test.ts src/lib/calculators/lane-kapasitet.test.ts src/lib/calculators/sifo.test.ts src/lib/tilbud.test.ts src/lib/calculators/bsu.test.ts src/lib/calculators/eie-leie.test.ts src/lib/calculators/feriepenger.test.ts src/lib/calculators/utleiebolig.test.ts src/lib/netthandel.test.ts src/lib/ordbok-inline.test.ts src/lib/ordbok-topics.test.ts",
     "typecheck": "tsc --noEmit",
     "tilbud:report": "node --import tsx scripts/tilbud/report.ts"
   },

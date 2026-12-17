@@ -9,7 +9,7 @@ describe("createOrdbokLinker", () => {
     const second = link("Nettoformue og refinansiering kom senere.");
 
     assert.match(first, /\[egenkapital\]\(\/ordbok\/egenkapital\)/);
-    assert.match(first, /\[utbytte\]\(\/ordbok\/utbytte\)/);
+    assert.match(first, /\[utbytte\]\(\/ordbok\/sparing-og-investering#utbytte\)/);
     assert.doesNotMatch(first, /\[inflasjon\]/);
     assert.equal(second, "Nettoformue og refinansiering kom senere.");
   });
@@ -20,7 +20,7 @@ describe("createOrdbokLinker", () => {
 
     assert.equal(
       result,
-      "Se [egenkapital](/ordbok/egenkapital) og [utbytte](/ordbok/utbytte).",
+      "Se [egenkapital](/ordbok/egenkapital) og [utbytte](/ordbok/sparing-og-investering#utbytte).",
     );
   });
 });

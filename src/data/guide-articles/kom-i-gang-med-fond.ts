@@ -9,7 +9,7 @@ export const komIGangMedFond: GuideArticleContent = {
       heading: "Hva er et fond?",
       paragraphs: [
         "Et fond er en kurv av mange investeringer: ofte aksjer og obligasjoner, forvaltet av et selskap. Når du kjøper andeler i fondet, eier du en liten bit av hele kurven.",
-        "Fordelen er spredning. Et [indeksfond](/ordbok/indeksfond) kan for eksempel følge hundrevis av selskaper i ett kjøp. Indeksfond har ofte lave kostnader. Aktivt forvaltede fond prøver å slå markedet, men har ofte høyere gebyr.",
+        "Fordelen er spredning. Et [indeksfond](/ordbok/sparing-og-investering#indeksfond) kan for eksempel følge hundrevis av selskaper i ett kjøp. Indeksfond har ofte lave kostnader. Aktivt forvaltede fond prøver å slå markedet, men har ofte høyere gebyr.",
       ],
     },
     {
@@ -30,7 +30,7 @@ export const komIGangMedFond: GuideArticleContent = {
     {
       heading: "Slik kommer du i gang",
       bullets: [
-        "1. Sørg for [bufferkonto](/ordbok/bufferkonto) først: fond er for langsiktige penger",
+        "1. Sørg for [bufferkonto](/ordbok/sparing-og-investering#bufferkonto) først: fond er for langsiktige penger",
         "2. Velg bank eller plattform med lave fondskostnader",
         "3. Start med ett bredt og billig globalt indeksfond som utgangspunkt",
         "4. Sett opp fast månedlig sparing",

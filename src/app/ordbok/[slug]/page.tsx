@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
-import { notFound } from "next/navigation";
+import { notFound, permanentRedirect } from "next/navigation";
+import { OrdbokTopicPage } from "@/components/ordbok/OrdbokTopicPage";
+import { getOrdbokHref, keepsOrdbokTermPage, ordbokTopics } from "@/lib/ordbok-topics";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { OrdbokTermDetail } from "@/components/ordbok/OrdbokTermDetail";
 import { getOrdbokArticle } from "@/data/ordbok-articles";
@@ -15,16 +17,25 @@ interface OrdbokTermPageProps {
 }
 
 export async function generateStaticParams() {
-  return getOrdbok().map((entry) => ({ slug: entry.slug }));
+  return [
+    ...ordbokTopics.map((topic) => ({ slug: topic.slug })),
+    ...getOrdbok().filter((entry) => keepsOrdbokTermPage(entry.slug)).map((entry) => ({ slug: entry.slug })),
+  ];
 }
 
 export async function generateMetadata({
   params,
 }: OrdbokTermPageProps): Promise<Metadata> {
   const { slug } = await params;
+  const topic = ordbokTopics.find((item) => item.slug === slug);
+  if (topic) return createPageMetadata({
+    title: `${topic.title} – økonomiske begreper`,
+    description: topic.description,
+    path: `/ordbok/${topic.slug}`,
+  });
   const entry = getOrdbokBySlug(slug);
 
-  if (!entry) return {};
+  if (!entry || !keepsOrdbokTermPage(entry.slug)) return {};
 
   return createPageMetadata({
     title:
@@ -39,9 +50,12 @@ export async function generateMetadata({
 
 export default async function OrdbokTermPage({ params }: OrdbokTermPageProps) {
   const { slug } = await params;
+  const topic = ordbokTopics.find((item) => item.slug === slug);
+  if (topic) return <OrdbokTopicPage topic={topic} />;
   const entry = getOrdbokBySlug(slug);
 
   if (!entry) notFound();
+  if (!keepsOrdbokTermPage(entry.slug)) permanentRedirect(getOrdbokHref(entry.slug));
 
   const article = getOrdbokArticle(entry.slug);
   const related = getOrdbok()

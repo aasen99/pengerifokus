@@ -193,7 +193,7 @@ export const internasjonaleFormuesbyggerArtikler = {
     lastVerified: "2026-08-11",
     relatedLinks: [
       { label: "Egenkapital i ordboken", href: "/ordbok/egenkapital" },
-      { label: "Aksje i ordboken", href: "/ordbok/aksje" },
+      { label: "Aksje i ordboken", href: "/ordbok/sparing-og-investering#aksje" },
     ],
   }),
 
@@ -474,7 +474,7 @@ export const internasjonaleFormuesbyggerArtikler = {
     ],
     lastVerified: "2026-08-11",
     relatedLinks: [
-      { label: "Aksje i ordboken", href: "/ordbok/aksje" },
+      { label: "Aksje i ordboken", href: "/ordbok/sparing-og-investering#aksje" },
       { label: "Egenkapital i ordboken", href: "/ordbok/egenkapital" },
     ],
   }),
@@ -947,7 +947,7 @@ export const internasjonaleFormuesbyggerArtikler = {
     ],
     lastVerified: "2026-08-11",
     relatedLinks: [
-      { label: "Aksje i ordboken", href: "/ordbok/aksje" },
+      { label: "Aksje i ordboken", href: "/ordbok/sparing-og-investering#aksje" },
       { label: "Elon Musk", href: "/formuesbyggere/elon-musk" },
     ],
   }),
@@ -1711,7 +1711,7 @@ export const internasjonaleFormuesbyggerArtikler = {
       { label: "Bill Gates", href: "/formuesbyggere/bill-gates" },
       { label: "Elon Musk", href: "/formuesbyggere/elon-musk" },
       { label: "Jeff Bezos", href: "/formuesbyggere/jeff-bezos" },
-      { label: "Aksje i ordboken", href: "/ordbok/aksje" },
+      { label: "Aksje i ordboken", href: "/ordbok/sparing-og-investering#aksje" },
     ],
   }),
 

@@ -39,7 +39,7 @@ export default function LuksusfelleTavlePage() {
       <ToolRelatedGuides
         guides={[
           { label: "Kutt faste kostnader", href: "/guider/kutt-faste-kostnader" },
-          { label: "Faste kostnader i ordboken", href: "/ordbok/fast-kostnad" },
+          { label: "Faste kostnader i ordboken", href: "/ordbok/formue-og-okonomi#fast-kostnad" },
         ]}
       />
     </div>

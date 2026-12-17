@@ -95,6 +95,6 @@ export const lanerammeForBoligkjop: GuideArticleContent = {
     { label: "Eie eller leie bolig", href: "/guider/eie-eller-leie-bolig" },
     { label: "Betal ned dyr gjeld", href: "/guider/betal-ned-dyr-gjeld" },
     { label: "Egenkapital i ordboken", href: "/ordbok/egenkapital" },
-    { label: "Gjeldsgrad i ordboken", href: "/ordbok/gjeldsgrad" },
+    { label: "Gjeldsgrad i ordboken", href: "/ordbok/bolig-og-lan#gjeldsgrad" },
   ],
 };

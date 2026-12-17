@@ -98,7 +98,7 @@ export default function ProsentnedgangPage() {
         guides={[
           { label: "Prosentregning", href: "/guider/prosentregning" },
           { label: "Prosentøkning-kalkulator", href: "/verktoy/prosentokning" },
-          { label: "Prosentnedgang i ordboken", href: "/ordbok/prosentnedgang" },
+          { label: "Prosentnedgang i ordboken", href: "/ordbok/formue-og-okonomi#prosentnedgang" },
         ]}
       />
     </div>

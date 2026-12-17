@@ -8,7 +8,7 @@ export const byggBufferkonto: GuideArticleContent = {
     {
       heading: "Hva er en bufferkonto?",
       paragraphs: [
-        "[Bufferkontoen](/ordbok/bufferkonto) er penger du setter til side for det du ikke planlegger: bil som ryker, tannlege, plutselig jobbtap eller en ødelagt vaskemaskin.",
+        "[Bufferkontoen](/ordbok/sparing-og-investering#bufferkonto) er penger du setter til side for det du ikke planlegger: bil som ryker, tannlege, plutselig jobbtap eller en ødelagt vaskemaskin.",
         "Pengene bør være lett tilgjengelige på en vanlig sparekonto, ikke låst i fond eller [BSU](/ordbok/bsu).",
       ],
     },
@@ -44,6 +44,6 @@ export const byggBufferkonto: GuideArticleContent = {
   relatedLinks: [
     { label: "Sparekalkulator", href: "/verktoy/sparekalkulator" },
     { label: "Betal ned dyr gjeld", href: "/guider/betal-ned-dyr-gjeld" },
-    { label: "Bufferkonto i ordboken", href: "/ordbok/bufferkonto" },
+    { label: "Bufferkonto i ordboken", href: "/ordbok/sparing-og-investering#bufferkonto" },
   ],
 };

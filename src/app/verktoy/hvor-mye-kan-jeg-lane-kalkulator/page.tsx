@@ -47,7 +47,7 @@ export default function HvorMyeKanJegLaneKalkulatorPage() {
           { label: "Eie eller leie bolig", href: "/guider/eie-eller-leie-bolig" },
           { label: "BSU-kalkulator", href: "/verktoy/bsu-kalkulator" },
           { label: "Egenkapital i ordboken", href: "/ordbok/egenkapital" },
-          { label: "Gjeldsgrad i ordboken", href: "/ordbok/gjeldsgrad" },
+          { label: "Gjeldsgrad i ordboken", href: "/ordbok/bolig-og-lan#gjeldsgrad" },
         ]}
       />
     </div>

@@ -202,7 +202,7 @@ export const ordbok: OrdbokEntry[] = [
     status: "published",
     term: "Betalingsanmerkning",
     definition:
-      "Registrering på deg når du ikke har betalt en regning i tide. Kan gjøre det vanskeligere å få lån.",
+      "Registrert betalingsmislighold etter at bestemte vilkår er oppfylt. Kan gjøre det vanskeligere å få lån.",
     category: "Lån",
     tags: ["inkasso", "kreditt"],
     createdAt: "2026-06-11",

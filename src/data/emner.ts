@@ -140,7 +140,7 @@ export const emner: EmneHub[] = [
             description: "Borettslagets lån som inngår i totalprisen.",
           },
           {
-            href: "/ordbok/dokumentavgift",
+            href: "/ordbok/bolig-og-lan#dokumentavgift",
             label: "Dokumentavgift",
             description: "2,5 % ved tinglysing av fast eiendom.",
           },
@@ -150,12 +150,12 @@ export const emner: EmneHub[] = [
             description: "Skattefradrag for rentekostnader på lån.",
           },
           {
-            href: "/ordbok/boliglan",
+            href: "/ordbok/bolig-og-lan#boliglan",
             label: "Boliglån",
             description: "Lån med pant i bolig, ofte lavere rente enn forbruksgjeld.",
           },
           {
-            href: "/ordbok/depositum",
+            href: "/ordbok/bolig-og-lan#depositum",
             label: "Depositum",
             description: "Sikkerhet ved leie, bundet kapital med alternativkostnad.",
           },
@@ -326,7 +326,7 @@ export const emner: EmneHub[] = [
             description: "Skattefradrag for renter du betaler.",
           },
           {
-            href: "/ordbok/lavinemetode",
+            href: "/ordbok/bank-og-kredittkort#lavinemetode",
             label: "Lavinemetode",
             description: "Ekstra på høyeste rente først.",
           },
@@ -431,22 +431,22 @@ export const emner: EmneHub[] = [
             description: "Avkastning på tidligere avkastning over tid.",
           },
           {
-            href: "/ordbok/indeksfond",
+            href: "/ordbok/sparing-og-investering#indeksfond",
             label: "Indeksfond",
             description: "Fond som følger en markedsindeks, ofte med lave kostnader.",
           },
           {
-            href: "/ordbok/bufferkonto",
+            href: "/ordbok/sparing-og-investering#bufferkonto",
             label: "Bufferkonto",
             description: "Lett tilgjengelige penger til uforutsette utgifter.",
           },
           {
-            href: "/ordbok/aksjefond",
+            href: "/ordbok/sparing-og-investering#aksjefond",
             label: "Aksjefond",
             description: "Fond som primært eier aksjer.",
           },
           {
-            href: "/ordbok/avkastning",
+            href: "/ordbok/sparing-og-investering#avkastning",
             label: "Avkastning",
             description: "Hva sparingen eller investeringen gir over tid.",
           },
@@ -565,22 +565,22 @@ export const emner: EmneHub[] = [
         heading: "Ordbok",
         links: [
           {
-            href: "/ordbok/cashback",
+            href: "/ordbok/bonus-og-medlemsfordeler#cashback",
             label: "Cashback",
             description: "Prosent tilbake på kjøp, ofte som poeng eller saldo.",
           },
           {
-            href: "/ordbok/bonuspoeng",
+            href: "/ordbok/bonus-og-medlemsfordeler#bonuspoeng",
             label: "Bonuspoeng",
             description: "Poeng til reise eller varer, med variabel verdi.",
           },
           {
-            href: "/ordbok/kjopeutbytte",
+            href: "/ordbok/bonus-og-medlemsfordeler#kjopeutbytte",
             label: "Kjøpeutbytte",
             description: "Andel av handelen tilbake, typisk i samvirkelag.",
           },
           {
-            href: "/ordbok/spenn",
+            href: "/ordbok/bonus-og-medlemsfordeler#spenn",
             label: "Spenn",
             description: "Felles poengvaluta hos blant annet Norwegian og Strawberry.",
           },
@@ -714,22 +714,22 @@ export const emner: EmneHub[] = [
         heading: "Ordbok",
         links: [
           {
-            href: "/ordbok/budsjett",
+            href: "/ordbok/formue-og-okonomi#budsjett",
             label: "Budsjett",
             description: "Plan for inntekter og utgifter over en periode.",
           },
           {
-            href: "/ordbok/fast-kostnad",
+            href: "/ordbok/formue-og-okonomi#fast-kostnad",
             label: "Fast kostnad",
             description: "Utgifter som gjentar seg, som husleie og abonnement.",
           },
           {
-            href: "/ordbok/bufferkonto",
+            href: "/ordbok/sparing-og-investering#bufferkonto",
             label: "Bufferkonto",
             description: "Penger satt av til det uforutsette.",
           },
           {
-            href: "/ordbok/likviditet",
+            href: "/ordbok/formue-og-okonomi#likviditet",
             label: "Likviditet",
             description: "Hvor raskt du kan betale regninger uten å selge eiendeler.",
           },
@@ -739,7 +739,7 @@ export const emner: EmneHub[] = [
             description: "Det som er igjen etter skatt og faste forpliktelser.",
           },
           {
-            href: "/ordbok/kontantstrom",
+            href: "/ordbok/formue-og-okonomi#kontantstrom",
             label: "Kontantstrøm",
             description: "Penger inn minus penger ut i en periode.",
           },

@@ -48,7 +48,7 @@ export const coop: FordelArticleContent = {
     {
       heading: "Slik fungerer kjøpeutbytte",
       paragraphs: [
-        "[Kjøpeutbytte](/ordbok/kjopeutbytte) er penger du får tilbake basert på handel i Coop. Coop beskriver det som en andel av kjøpesummen. Minimumssatsen er 1 %, og du opptjener når du handler og registrerer medlemskapet med Coop-appen, medlemskort eller løsninger som Coop Mastercard.",
+        "[Kjøpeutbytte](/ordbok/bonus-og-medlemsfordeler#kjopeutbytte) er penger du får tilbake basert på handel i Coop. Coop beskriver det som en andel av kjøpesummen. Minimumssatsen er 1 %, og du opptjener når du handler og registrerer medlemskapet med Coop-appen, medlemskort eller løsninger som Coop Mastercard.",
         "Kjøpeutbytte settes inn på medlemskonto og overføres normalt én gang i året. Coop oppgir at kjøpeutbyttet blir tilgjengelig året etter opptjeningsåret. Flere samvirkelag godskriver i januar, mens Coop kundeservice også oppgir utbetaling i februar året etter.",
       ],
       bullets: [
@@ -261,7 +261,7 @@ export const coop: FordelArticleContent = {
     { label: "Drivstoffpriser", href: "/guider/drivstoffpriser" },
     { label: "Trumf, bonusprogram hos NorgesGruppen", href: "/fordeler/trumf" },
     { label: "Kredittkortfordeler", href: "/fordeler/kredittkortfordeler" },
-    { label: "Kjøpeutbytte i ordboken", href: "/ordbok/kjopeutbytte" },
+    { label: "Kjøpeutbytte i ordboken", href: "/ordbok/bonus-og-medlemsfordeler#kjopeutbytte" },
     { label: "Emne: bonus og fordeler", href: "/emner/bonus-og-fordeler" },
   ],
 };

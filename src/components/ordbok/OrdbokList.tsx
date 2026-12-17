@@ -9,6 +9,7 @@ import { calculatorInputClassName } from "@/components/verktoy/calculator-ui";
 
 interface OrdbokListProps {
   entries: OrdbokEntry[];
+  entryLinks: Record<string, string>;
   initialQuery?: string;
 }
 
@@ -31,7 +32,7 @@ function SearchIcon() {
   );
 }
 
-export function OrdbokList({ entries, initialQuery = "" }: OrdbokListProps) {
+export function OrdbokList({ entries, entryLinks, initialQuery = "" }: OrdbokListProps) {
   const [query, setQuery] = useState(initialQuery);
   const [category, setCategory] = useState<string | null>(null);
 
@@ -122,7 +123,7 @@ export function OrdbokList({ entries, initialQuery = "" }: OrdbokListProps) {
           return (
             <Link
               key={entry.id}
-              href={`/ordbok/${entry.slug}`}
+              href={entryLinks[entry.slug]}
               hidden={!visible}
               className={`group rounded-xl border border-stone-200 bg-white p-3.5 transition-colors hover:border-orange-300 ${
                 visible ? "" : "hidden"

@@ -42,7 +42,7 @@ export default function BonuskalkulatorPage() {
       <ToolRelatedGuides
         guides={[
           { label: "Velg riktig kredittkort", href: "/guider/velg-riktig-kredittkort" },
-          { label: "Bonuspoeng (ordbok)", href: "/ordbok/bonuspoeng" },
+          { label: "Bonuspoeng (ordbok)", href: "/ordbok/bonus-og-medlemsfordeler#bonuspoeng" },
           { label: "Trumf", href: "/fordeler/trumf" },
           { label: "Spenn", href: "/fordeler/spenn" },
           { label: "Kredittkortfordeler", href: "/fordeler/kredittkortfordeler" },

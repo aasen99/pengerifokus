@@ -116,7 +116,7 @@ Historien hennes er først og fremst en historie om arv. Den er samtidig et tyde
     {
       heading: "Milliardene arbeider videre",
       paragraphs: [
-        "Regnskapene viser hvor store beløp som beveger seg inne i investeringssystemet. Resultatene varierer mye fra år til år fordi aksjekurser, realiserte gevinster, [utbytte](/ordbok/utbytte) og verdsettelsen av investeringene endrer seg. Ett enkelt årsresultat sier derfor mindre om en investor som Sundt enn utviklingen over mange år.",
+        "Regnskapene viser hvor store beløp som beveger seg inne i investeringssystemet. Resultatene varierer mye fra år til år fordi aksjekurser, realiserte gevinster, [utbytte](/ordbok/sparing-og-investering#utbytte) og verdsettelsen av investeringene endrer seg. Ett enkelt årsresultat sier derfor mindre om en investor som Sundt enn utviklingen over mange år.",
       ],
       cards: [
         {
@@ -192,7 +192,7 @@ Historien hennes er først og fremst en historie om arv. Den er samtidig et tyde
       heading: "Den viktigste lærdommen",
       paragraphs: [
         "Helene Sundts historie er ikke en oppskrift på hvordan man blir milliardær fra null. Den viser hva langsiktig eierskap kan gjøre med kapital som allerede finnes.",
-        "For en vanlig sparer er skalaen en helt annen, men mekanismen er gjenkjennelig: Behold eierskap, spre risikoen, unngå at hele kapitalen forbrukes, og la avkastningen bli værende lenge nok til at den selv kan skape ny avkastning. For de fleste betyr det [aksjer](/ordbok/aksje) og [indeksfond](/ordbok/indeksfond) over tid, ikke et familieselskap på milliardnivå. Se også guiden [Kom i gang med fond](/guider/kom-i-gang-med-fond).",
+        "For en vanlig sparer er skalaen en helt annen, men mekanismen er gjenkjennelig: Behold eierskap, spre risikoen, unngå at hele kapitalen forbrukes, og la avkastningen bli værende lenge nok til at den selv kan skape ny avkastning. For de fleste betyr det [aksjer](/ordbok/sparing-og-investering#aksje) og [indeksfond](/ordbok/sparing-og-investering#indeksfond) over tid, ikke et familieselskap på milliardnivå. Se også guiden [Kom i gang med fond](/guider/kom-i-gang-med-fond).",
       ],
     },
   ],

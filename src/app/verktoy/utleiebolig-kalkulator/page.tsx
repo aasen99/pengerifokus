@@ -77,7 +77,7 @@ export default function UtleieboligKalkulatorPage() {
       <ToolRelatedGuides
         guides={[
           { label: "Eie eller leie bolig", href: "/guider/eie-eller-leie-bolig" },
-          { label: "Boliglån i ordboken", href: "/ordbok/boliglan" },
+          { label: "Boliglån i ordboken", href: "/ordbok/bolig-og-lan#boliglan" },
         ]}
       />
     </div>

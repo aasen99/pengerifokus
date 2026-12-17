@@ -56,7 +56,7 @@ export default function SifoKalkulatorPage() {
             label: "Luksusfellen-tavle",
             href: "/verktoy/luksusfelle-tavle",
           },
-          { label: "Budsjett i ordboken", href: "/ordbok/budsjett" },
+          { label: "Budsjett i ordboken", href: "/ordbok/formue-og-okonomi#budsjett" },
           { label: "Emne: budsjett", href: "/emner/budsjett" },
         ]}
       />

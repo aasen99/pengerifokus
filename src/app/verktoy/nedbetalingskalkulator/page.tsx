@@ -70,7 +70,7 @@ export default function NedbetalingskalkulatorPage() {
         guides={[
           { label: "Betal ned dyr gjeld", href: "/guider/betal-ned-dyr-gjeld" },
           { label: "Gjeldsbremsen", href: "/verktoy/gjeldsbremsen" },
-          { label: "Lavinemetode (ordbok)", href: "/ordbok/lavinemetode" },
+          { label: "Lavinemetode (ordbok)", href: "/ordbok/bank-og-kredittkort#lavinemetode" },
           { label: "Snøballmetode (ordbok)", href: "/ordbok/snoballmetode" },
           { label: "Rentekalkulator (ett lån)", href: "/verktoy/rentekalkulator" },
           { label: "Lånets reelle verdi", href: "/verktoy/lanets-reelle-verdi" },
