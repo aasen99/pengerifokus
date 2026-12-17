@@ -5,9 +5,28 @@ export const internasjonaleFormuesbyggerArtikler = {
   "warren-buffett": buildFormuesbyggerArticle({
     slug: "warren-buffett",
     seoAngle: "Hva kan vi lære av Warren Buffett?",
+    seoTitle: "Warren Buffett – formue, investeringer og arven etter orakelet fra Omaha",
+    factCards: [
+      { label: "Årlig avkastning", value: "19,7 %", note: "Berkshire, 1965–2025" },
+      { label: "Ved roret", value: "60 år", note: "Kontroll fra 1965, CEO til utgangen av 2025" },
+      { label: "Formue ved dødsfallet", value: "157,5 mrd. USD", note: "Reuters, 2. desember 2026 (anslag)" },
+    ],
+    factCardsNote: "Avkastningen gjelder Berkshire-aksjen, ikke Buffetts private formue. Formuesanslaget er historisk og usikkert.",
     shortAnswer:
-      "Warren Buffett ble rik ved å eie Berkshire Hathaway og reinvestere overskudd i forsikring, hele selskaper og store aksjeposter over femti år. Forsikringsfloat fra GEICO og andre selskaper ga billig investeringskapital som ble plassert i kvalitetsselskaper som Apple og Coca-Cola. Han tok nesten ingen utbytte og solgte sjelden. Formuen sitter i Berkshire-aksjer, ikke CEO-lønn. Greg Abel overtok som CEO 1. januar 2026, mens Buffett fortsatte som styreleder, et eksempel på at verdien ligger i strukturen, ikke i én persons daglige arbeid.",
+      "Warren Buffett (1930–2026) bygde sin formue gjennom eierskap i Berkshire Hathaway og reinvestering av overskudd i forsikring, hele selskaper og børsnoterte aksjer. Sammen med Charlie Munger gjorde han et svakt tekstilselskap til et av USAs største konglomerater. Hans private formue bestod hovedsakelig av Berkshire-aksjer. Greg Abel overtok som konsernsjef 1. januar 2026. Buffett gikk bort 1. desember samme år, 96 år gammel.",
+    bodySections: [
+      { heading: "Fra avisbud til investor", paragraphs: ["Buffett tjente penger på avisruter allerede som ung og kjøpte sine første aksjer som barn. Studiene hos Benjamin Graham ga ham et fundament i verdiinvestering: å vurdere hva en virksomhet er verdt, uavhengig av dagens børspris.", "Charlie Munger bidro til å flytte oppmerksomheten fra billige selskaper til lønnsomme virksomheter med varige konkurransefortrinn. Berkshire ble deres viktigste redskap for å reinvestere kapital over flere tiår."] },
+      { heading: "Investeringene som formet Berkshire", cards: [
+        { title: "Coca-Cola", paragraphs: ["Berkshire begynte å kjøpe aksjer i 1988. Merkevaren og distribusjonen illustrerer betydningen av varige konkurransefortrinn."] },
+        { title: "American Express", paragraphs: ["En mangeårig investering i et betalingsnettverk med sterk merkevare og lojale kunder."] },
+        { title: "Apple", paragraphs: ["Berkshire begynte å investere i Apple i 2016. Investeringen illustrerte at et teknologiselskap også kan vurderes som en forbrukervirksomhet med sterk kundelojalitet."] },
+        { title: "BNSF og GEICO", paragraphs: ["Jernbanen BNSF og forsikringsselskapet GEICO ble heleide virksomheter, ikke bare aksjeposter. Forsikringsvirksomheten gir kapital til investeringer, men medfører også risiko for erstatningsutbetalinger."] },
+      ] },
+      { heading: "Buffetts investeringsfilosofi", bullets: ["Forstå virksomheten før du vurderer aksjen.", "Vurder konkurransefortrinn og hvor lenge de kan vare.", "Skill selskapets verdi fra prisen i markedet.", "Vær tålmodig, men endre vurderingen når fakta endres.", "Behold likviditet og ta risiko på alvor."] },
+      { heading: "Arven etter Buffett", paragraphs: ["Aksjonærbrevene og årsmøtene i Omaha gjorde investeringsfilosofien tilgjengelig for flere generasjoner. Ved dødsfallet var planen at hans gjenværende Berkshire-aksjer skulle gå til veldedighet gjennom familiens stiftelser. Formuen var derfor ikke et mål på kontanter han disponerte fritt.", "Berkshire lever videre under Greg Abel. De historiske resultatene er bemerkelsesverdige, men selskapets størrelse, fremtidige kapitalbehov og endrede markedsforhold gjør at de ikke kan brukes som en forventning om fremtidig avkastning."] },
+    ],
     timeline: [
+      { date: "1930", title: "Født i Omaha", description: "Warren Edward Buffett ble født 30. august." },
       {
         date: "1956",
         title: "Buffett Partnership startes",
@@ -28,9 +47,9 @@ export const internasjonaleFormuesbyggerArtikler = {
       },
       {
         date: "2016",
-        title: "Apple blir største post",
+        title: "Berkshire begynner å kjøpe Apple",
         description:
-          "Berkshire bygde en massiv Apple-posisjon som viste at selv en 86-åring fortsatt satte milliarder i børsaksjer.",
+          "Apple ble senere en av Berkshires største børsnoterte investeringer.",
       },
       {
         date: "1. jan. 2026",
@@ -38,12 +57,14 @@ export const internasjonaleFormuesbyggerArtikler = {
         description:
           "Abel overtok som operativ leder, mens Buffett fortsatte som styreleder i et konglomerat bygget over seks tiår.",
       },
+      { date: "September 2026", title: "Trer av som styreleder", description: "Buffett avsluttet sin rolle som styreleder og ble æresstyreleder." },
+      { date: "1. des. 2026", title: "Et investeringsliv avsluttes", description: "Berkshire kunngjorde at Buffett var gått bort, 96 år gammel." },
     ],
     wealthSources: [
       {
         category: "aksjer",
         description:
-          "Berkshire Hathaway-aksjer og store børsnoterte poster som Apple og Coca-Cola utgjør hoveddelen av formuen.",
+          "Buffetts personlige formue bestod hovedsakelig av Berkshire Hathaway-aksjer. Apple og Coca-Cola var investeringer eid av Berkshire, ikke direkte personlige beholdninger.",
       },
       {
         category: "selskaper",
@@ -77,6 +98,10 @@ export const internasjonaleFormuesbyggerArtikler = {
       "Unngå gjeld og produkter du ikke forstår, enkelt, men krevende å følge.",
     ],
     sources: [
+      { label: "Berkshire Hathaway: årsrapport 2025, avkastningstabell side 19–20", url: "https://www.berkshirehathaway.com/2025ar/2025ar.pdf", tier: "primary" },
+      { label: "Berkshire Hathaway: melding og minneord 1. desember 2026", url: "https://www.berkshirehathaway.com/news/dec0126.pdf", tier: "primary" },
+      { label: "Berkshire Hathaway: originale aksjonærbrev", url: "https://www.berkshirehathaway.com/letters/letters.html", tier: "primary" },
+      { label: "Reuters: formuesanslag ved dødsfallet", url: "https://www.investing.com/news/stock-market-news/berkshire-hathaway-says-warren-buffett-has-passed-away-5059969", tier: "tertiary" },
       {
         label: "Berkshire Hathaway: årsbrev og rapporter",
         url: "https://www.berkshirehathaway.com/reports.html",
@@ -88,7 +113,7 @@ export const internasjonaleFormuesbyggerArtikler = {
         tier: "primary",
       },
     ],
-    lastVerified: "2026-08-11",
+    lastVerified: "2026-12-12",
     relatedLinks: [
       { label: "Kom i gang med fond", href: "/guider/kom-i-gang-med-fond" },
       { label: "Regel 72", href: "/verktoy/regel-72" },
