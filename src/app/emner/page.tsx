@@ -51,7 +51,7 @@ export default function EmnerIndexPage() {
 
       <HubCrossLinks
         links={[
-          { href: "/guider", label: "Alle guider" },
+          { href: "/guider", label: "Alle artikler" },
           { href: "/verktoy", label: "Alle verktøy" },
           { href: "/ordbok", label: "Ordbok" },
         ]}

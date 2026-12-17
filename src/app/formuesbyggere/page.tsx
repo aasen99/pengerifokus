@@ -67,7 +67,7 @@ export default function FormuesbyggerePage() {
         links={[
           { href: "/emner/sparing-og-investering", label: "Emne: sparing og investering" },
           { href: "/ordbok/sitater", label: "Sitater" },
-          { href: "/guider", label: "Guider" },
+          { href: "/guider", label: "Artikler" },
           { href: "/verktoy", label: "Verktøy" },
         ]}
       />

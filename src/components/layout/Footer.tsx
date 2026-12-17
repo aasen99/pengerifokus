@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { CookiePreferencesLink } from "@/components/layout/CookiePreferencesLink";
-import { popularTools, primaryNav, secondaryNav } from "@/data/nav";
+
 
 function FooterColumn({
   title,
@@ -34,45 +34,44 @@ export function Footer() {
   return (
     <footer className="mt-auto border-t border-stone-200 bg-stone-50">
       <div className="mx-auto max-w-6xl px-4 py-10 sm:px-6">
-        <div className="grid gap-10 sm:grid-cols-2 lg:grid-cols-4">
-          <div>
-            <p className="font-semibold text-stone-900">Penger i Fokus</p>
-            <p className="mt-1.5 text-sm leading-relaxed text-stone-600">
-              Forstå, spare og bruke penger smartere.
-            </p>
-          </div>
+        <div className="mb-7">
+          <p className="font-semibold text-stone-900">Penger i Fokus</p>
+          <p className="mt-1.5 text-sm leading-relaxed text-stone-600">
+            Forstå, spare og bruke penger smartere.
+          </p>
+        </div>
 
+        <nav className="grid gap-8 sm:grid-cols-3" aria-label="Bunnmeny">
           <FooterColumn title="Innhold">
-            {primaryNav.map((item) => (
-              <FooterLink key={item.href} href={item.href} label={item.label} />
-            ))}
+            <FooterLink href="/guider" label="Artikler" />
+            <FooterLink href="/fordeler" label="Bonus & Tilbud" />
+            <FooterLink href="/tilbud" label="Tilbudsoversikt" />
+            <FooterLink href="/formuesbyggere" label="Formuesbyggere" />
             <FooterLink href="/emner" label="Emner" />
           </FooterColumn>
 
-          <FooterColumn title="Mer">
-            {secondaryNav.map((item) => (
-              <FooterLink key={item.href} href={item.href} label={item.label} />
-            ))}
-            <FooterLink href="/om" label="Om Penger i Fokus" />
+          <FooterColumn title="Verktøy & Oppslag">
+            <FooterLink href="/verktoy" label="Alle verktøy" />
+            <FooterLink href="/verktoy/sifo-kalkulator" label="SIFO-kalkulator" />
+            <FooterLink href="/verktoy/prosentkalkulator" label="Prosentkalkulator" />
+            <FooterLink href="/verktoy/okonomisk-rontgen" label="Økonomisk røntgen" />
+            <FooterLink href="/verktoy/gjeldsbremsen" label="Gjeldsbremsen" />
+            <FooterLink href="/ordbok" label="Ordbok" />
           </FooterColumn>
 
-          <FooterColumn title="Populære verktøy">
-            {popularTools.slice(0, 6).map((item) => (
-              <FooterLink key={item.href} href={item.href} label={item.label} />
-            ))}
+          <FooterColumn title="Om Penger i Fokus">
+            <FooterLink href="/om" label="Om oss" />
+            <FooterLink href="/om/metode" label="Metode & kilder" />
+            <FooterLink href="/personvern" label="Personvern" />
+            <li className="text-sm"><CookiePreferencesLink /></li>
           </FooterColumn>
-        </div>
+        </nav>
 
         <div className="mt-8 flex flex-wrap items-center gap-x-4 gap-y-2 border-t border-stone-200 pt-6 text-xs text-stone-500">
           <p>
             © {new Date().getFullYear()} Penger i Fokus. Informasjonen er
             veiledende og erstatter ikke individuell rådgivning.
           </p>
-          <Link href="/om" className="text-stone-600 hover:text-orange-600">
-            Om
-          </Link>
-          <Link href="/personvern" className="text-stone-600 hover:text-orange-600">Personvern</Link>
-          <CookiePreferencesLink />
         </div>
       </div>
     </footer>

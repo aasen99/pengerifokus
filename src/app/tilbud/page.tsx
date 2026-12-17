@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { BonusNavigation } from "@/components/ui/BonusNavigation";
 import { PageHeader } from "@/components/ui/PageHeader";
 import { HubCrossLinks } from "@/components/seo/HubCrossLinks";
 import { HubPageSeo } from "@/components/seo/HubPageSeo";
@@ -169,6 +170,8 @@ export default async function TilbudPage({ searchParams }: TilbudPageProps) {
 
       <PageHeader title={TILBUD_SEO_TITLE} description={TILBUD_INTRO} />
 
+      <BonusNavigation active="tilbud" />
+
       <div className="space-y-5">
         <TilbudBrowser
           showFindings={showFindings}
@@ -207,7 +210,7 @@ export default async function TilbudPage({ searchParams }: TilbudPageProps) {
         links={[
           { href: "/fordeler", label: FORDELSPROGRAMMER_TITLE },
           { href: "/verktoy/bonuskalkulator", label: "Bonuskalkulator" },
-          { href: "/guider", label: "Guider" },
+          { href: "/guider", label: "Artikler" },
         ]}
       />
     </div>

@@ -13,7 +13,7 @@ const paths = [
   },
   {
     href: "/guider",
-    title: "Les guider",
+    title: "Les artikler",
     description: "Steg for steg om sparing, gjeld og bolig.",
   },
   {

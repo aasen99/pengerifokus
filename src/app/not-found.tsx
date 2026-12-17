@@ -142,13 +142,13 @@ export default function NotFound() {
         <section>
           <div className="flex flex-wrap items-end justify-between gap-3">
             <h2 className="text-xl font-bold text-stone-900">
-              Populære guider
+              Populære artikler
             </h2>
             <Link
               href="/guider"
               className="text-sm font-semibold text-orange-600 hover:text-orange-700"
             >
-              Alle guider →
+              Alle artikler →
             </Link>
           </div>
           <div className="mt-4 grid gap-3 sm:grid-cols-2">

@@ -18,7 +18,11 @@ export interface BaseContent {
   updatedAt: string;
 }
 
+export type ArticleKind = "guide" | "aktuelt" | "test";
+
 export interface Guide extends BaseContent {
+  /** Redaksjonell innholdstype, uavhengig av emne. Eldre guider har standardtypen guide. */
+  articleKind?: ArticleKind;
   title: string;
   description: string;
   category: string;

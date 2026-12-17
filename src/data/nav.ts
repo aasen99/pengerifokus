@@ -4,21 +4,24 @@ export interface NavItem {
 }
 
 export const primaryNav: NavItem[] = [
-  { href: "/guider", label: "Guider" },
+  { href: "/guider", label: "Artikler" },
   { href: "/verktoy", label: "Verktøy" },
-  { href: "/tilbud", label: "Tilbud" },
+  { href: "/fordeler", label: "Bonus & Tilbud" },
+  { href: "/formuesbyggere", label: "Formuesbyggere" },
 ];
 
 export const secondaryNav: NavItem[] = [
-  { href: "/fordeler", label: "Fordelsprogrammer" },
-  { href: "/formuesbyggere", label: "Formuesbyggere" },
   { href: "/ordbok", label: "Ordbok" },
+  { href: "/om", label: "Om oss" },
+  { href: "/om/metode", label: "Metode & kilder" },
 ];
 
-export const extraNav: NavItem[] = [
-  { href: "/emner", label: "Emner" },
-  { href: "/om", label: "Om Penger i Fokus" },
-];
+export function isNavActive(pathname: string, href: string): boolean {
+  if (href === "/fordeler" && (pathname === "/tilbud" || pathname.startsWith("/tilbud/"))) {
+    return true;
+  }
+  return href === "/" ? pathname === "/" : pathname === href || pathname.startsWith(href + "/");
+}
 
 export const popularTools: NavItem[] = [
   { href: "/verktoy/okonomisk-rontgen", label: "Økonomisk røntgen" },

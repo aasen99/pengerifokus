@@ -91,7 +91,7 @@ export default async function OrdbokPage({ searchParams }: OrdbokPageProps) {
 
       <HubCrossLinks
         links={[
-          { href: "/guider", label: "Guider" },
+          { href: "/guider", label: "Artikler" },
           { href: "/ordbok/formue-og-okonomi#prosent", label: "Prosent" },
           { href: "/formuesbyggere", label: FORMUESBYGGERE_TITLE },
         ]}

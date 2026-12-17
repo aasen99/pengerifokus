@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { PageHeader } from "@/components/ui/PageHeader";
-import { ContentCard } from "@/components/ui/ContentCard";
+import { ArticleList } from "@/components/guider/ArticleList";
+import { sortArticles } from "@/lib/article-list";
 import { HubCrossLinks } from "@/components/seo/HubCrossLinks";
 import { HubPageSeo } from "@/components/seo/HubPageSeo";
 import { getGuides } from "@/lib/content";
@@ -8,10 +9,10 @@ import { hasGuideArticle } from "@/data/guide-articles";
 import { createPageMetadata } from "@/lib/seo";
 
 const pageDescription =
-  "Praktiske økonomiguider for sparing, investering, gjeld, bolig og hverdagsøkonomi. Steg-for-steg hjelp uten bankjargong.";
+  "Praktiske økonomiguider, aktuelle saker og vurderinger av banker og tjenester. Få oversikt over sparing, investering, gjeld, bolig og hverdagsøkonomi.";
 
 export const metadata: Metadata = createPageMetadata({
-  title: "Økonomiguider for hverdagen",
+  title: "Artikler og økonomiguider for hverdagen",
   description: pageDescription,
   path: "/guider",
   keywords: [
@@ -26,12 +27,12 @@ export const metadata: Metadata = createPageMetadata({
 
 export default function GuiderPage() {
   const guides = getGuides();
-  const listed = guides.filter((guide) => hasGuideArticle(guide.slug));
+  const listed = sortArticles(guides.filter((guide) => hasGuideArticle(guide.slug)));
 
   return (
     <div className="mx-auto max-w-6xl px-4 py-8 sm:px-6 sm:py-10">
       <HubPageSeo
-        name="Guider"
+        name="Artikler"
         description={pageDescription}
         path="/guider"
         items={listed.map((guide) => ({
@@ -42,29 +43,11 @@ export default function GuiderPage() {
       />
 
       <PageHeader
-        title="Guider"
-        description="Praktiske veiledninger som hjelper deg å ta bedre valg med pengene dine, fra bufferkonto til fond, gjeld og prosentregning."
+        title="Artikler"
+        description="Guider, aktuelle saker og vurderinger som hjelper deg å ta bedre valg med pengene dine."
       />
 
-      <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-        {guides.map((guide) => {
-          const hasArticle = hasGuideArticle(guide.slug);
-          return (
-            <ContentCard
-              key={guide.id}
-              title={guide.title}
-              description={guide.description}
-              meta={guide.category}
-              tags={guide.tags}
-              contentType="Guide"
-              year={guide.updatedAt}
-              actionLabel={hasArticle ? "Les guiden" : "Kommer snart"}
-              disabled={!hasArticle}
-              href={hasArticle ? `/guider/${guide.slug}` : undefined}
-            />
-          );
-        })}
-      </div>
+      <ArticleList articles={listed} />
 
       <HubCrossLinks
         links={[

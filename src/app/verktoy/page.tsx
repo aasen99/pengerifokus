@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { PageHeader } from "@/components/ui/PageHeader";
 import { ContentCard } from "@/components/ui/ContentCard";
 import { HubCrossLinks } from "@/components/seo/HubCrossLinks";
@@ -86,6 +87,17 @@ export default function VerktoyPage() {
         description="Kalkulatorer og verktøy som hjelper deg å regne, planlegge og sammenligne, uten regneark."
       />
 
+      <Link
+        href="/ordbok"
+        className="group mb-8 flex items-center justify-between gap-4 rounded-xl border border-stone-200 bg-white px-4 py-3.5 transition-colors hover:border-orange-300"
+      >
+        <div>
+          <h2 className="font-semibold text-stone-900 group-hover:text-orange-700">Økonomiordbok</h2>
+          <p className="mt-1 text-sm text-stone-600">Slå opp økonomiske begreper og se praktiske eksempler.</p>
+        </div>
+        <span className="shrink-0 text-sm font-semibold text-orange-600" aria-hidden="true">Åpne →</span>
+      </Link>
+
       <div className="space-y-8">
         {grouped.map(({ category, tools: categoryTools }) => (
           <section key={category}>
@@ -115,9 +127,8 @@ export default function VerktoyPage() {
       <HubCrossLinks
         links={[
           { href: "/emner", label: "Emner" },
-          { href: "/guider", label: "Guider" },
+          { href: "/guider", label: "Artikler" },
           { href: "/guider/prosentregning", label: "Prosentregning" },
-          { href: "/ordbok", label: "Ordbok" },
         ]}
       />
     </div>

@@ -8,6 +8,7 @@ export const guider: Guide[] = [
   {
     "id": "guide-26",
     "slug": "skattekort-2027",
+    "articleKind": "aktuelt",
     "status": "published",
     "featured": true,
     "title": "Skattekortet 2027 – Skatteetaten kan ikke spå fremtiden din",
@@ -28,6 +29,7 @@ export const guider: Guide[] = [
   {
     id: "guide-25",
     slug: "penni-den-store-utfordreren",
+    articleKind: "test",
     status: "published",
     featured: true,
     title: "Penni: Den store utfordreren?",
@@ -50,6 +52,7 @@ export const guider: Guide[] = [
   {
     id: "guide-21",
     slug: "halv-skatt",
+    articleKind: "aktuelt",
     status: "published",
     featured: true,
     title: "Halv skatt i november eller desember?",
@@ -70,6 +73,7 @@ export const guider: Guide[] = [
   {
     id: "guide-19",
     slug: "rentemote-september-2026",
+    articleKind: "aktuelt",
     status: "published",
     title: "Rentemøtet i september 2026: Renten økte til 4,5 prosent",
     description:
@@ -89,6 +93,7 @@ export const guider: Guide[] = [
   {
     id: "guide-20",
     slug: "statsbudsjettet-2027",
+    articleKind: "aktuelt",
     status: "published",
     featured: true,
     title: "Statsbudsjettet 2027",
@@ -386,6 +391,7 @@ export const guider: Guide[] = [
   {
     id: "guide-18",
     slug: "trippel-trumf",
+    articleKind: "aktuelt",
     status: "published",
     featured: true,
     title: "Trippel-Trumf 2026: datoer og oversikt",

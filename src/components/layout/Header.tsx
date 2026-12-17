@@ -3,28 +3,14 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useState } from "react";
-import { primaryNav, secondaryNav } from "@/data/nav";
+import { isNavActive, primaryNav, secondaryNav } from "@/data/nav";
 
-function isNavActive(pathname: string, href: string): boolean {
-  return href === "/"
-    ? pathname === "/"
-    : pathname === href || pathname.startsWith(`${href}/`);
-}
-
-function navLinkClass(isActive: boolean, variant: "primary" | "secondary" | "mobile") {
+function navLinkClass(isActive: boolean, variant: "primary" | "mobile") {
   if (variant === "primary") {
-    return `rounded-full px-4 py-1.5 text-sm font-medium transition-colors ${
+    return `whitespace-nowrap rounded-full px-4 py-2 text-sm font-medium transition-colors ${
       isActive
         ? "bg-white text-stone-900 shadow-sm"
         : "text-stone-600 hover:text-stone-900"
-    }`;
-  }
-
-  if (variant === "secondary") {
-    return `text-sm transition-colors ${
-      isActive
-        ? "font-semibold text-orange-700"
-        : "text-stone-500 hover:text-stone-800"
     }`;
   }
 
@@ -50,7 +36,7 @@ export function Header() {
         </Link>
 
         <nav
-          className="hidden flex-1 justify-center lg:flex"
+          className="hidden flex-1 justify-end lg:flex"
           aria-label="Hovednavigasjon"
         >
           <div className="inline-flex items-center gap-0.5 rounded-full bg-stone-100/90 p-1">
@@ -68,31 +54,6 @@ export function Header() {
               );
             })}
           </div>
-        </nav>
-
-        <nav
-          className="hidden shrink-0 items-center gap-3 lg:flex"
-          aria-label="Sekundærnavigasjon"
-        >
-          {secondaryNav.map((item, index) => {
-            const isActive = isNavActive(pathname, item.href);
-            return (
-              <span key={item.href} className="inline-flex items-center gap-3">
-                {index > 0 && (
-                  <span className="text-stone-300" aria-hidden="true">
-                    ·
-                  </span>
-                )}
-                <Link
-                  href={item.href}
-                  className={navLinkClass(isActive, "secondary")}
-                  aria-current={isActive ? "page" : undefined}
-                >
-                  {item.label}
-                </Link>
-              </span>
-            );
-          })}
         </nav>
 
         <button
@@ -151,11 +112,11 @@ export function Header() {
 
             <div>
               <p className="px-3 text-xs font-semibold uppercase tracking-wider text-stone-400">
-                Mer innhold
+                Mer
               </p>
               <div className="mt-1 flex flex-col gap-1">
                 {secondaryNav.map((item) => {
-                  const isActive = isNavActive(pathname, item.href);
+                  const isActive = item.href === "/om" ? pathname === "/om" : isNavActive(pathname, item.href);
                   return (
                     <Link
                       key={item.href}

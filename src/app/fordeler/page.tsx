@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import { BonusNavigation } from "@/components/ui/BonusNavigation";
 import { PageHeader } from "@/components/ui/PageHeader";
 import { ContentCard } from "@/components/ui/ContentCard";
 import { HubCrossLinks } from "@/components/seo/HubCrossLinks";
@@ -81,6 +81,8 @@ export default function FordelerPage() {
         description={FORDELSPROGRAMMER_INTRO}
       />
 
+      <BonusNavigation active="fordeler" />
+
       <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
         {fordeler.map((fordel) => {
           const tilbudCount = getTilbudByFordel(fordel.slug).length;
@@ -102,14 +104,6 @@ export default function FordelerPage() {
           );
         })}
       </div>
-
-      <p className="mt-8 text-sm text-stone-500">
-        Leter du etter rabatter du kan bruke nå?{" "}
-        <Link href="/tilbud" className="font-medium text-orange-600 hover:text-orange-700">
-          Gå til {TILBUD_TITLE.toLowerCase()}
-        </Link>
-        .
-      </p>
 
       <HubCrossLinks
         links={[

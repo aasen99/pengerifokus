@@ -13,12 +13,12 @@ export function FeaturedGuides() {
   return (
     <section>
       <div className="flex flex-wrap items-end justify-between gap-3">
-        <h2 className="text-xl font-bold text-stone-900">Populære guider</h2>
+        <h2 className="text-xl font-bold text-stone-900">Populære artikler</h2>
         <Link
           href="/guider"
           className="text-sm font-semibold text-orange-600 hover:text-orange-700"
         >
-          Alle guider →
+          Alle artikler →
         </Link>
       </div>
 

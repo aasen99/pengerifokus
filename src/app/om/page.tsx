@@ -73,7 +73,7 @@ export default function OmPage() {
       <HubCrossLinks
         links={[
           { href: "/verktoy", label: "Verktøy" },
-          { href: "/guider", label: "Guider" },
+          { href: "/guider", label: "Artikler" },
           { href: "/fordeler", label: "Fordelsprogrammer" },
           { href: "/ordbok", label: "Ordbok" },
         ]}
