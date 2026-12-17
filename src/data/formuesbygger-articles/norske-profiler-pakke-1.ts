@@ -526,7 +526,7 @@ Dette er grunnen til at setningen «Gustav Magnar eier nesten halvparten av SalM
         date: "1980-tallet",
         title: "Gjennombrudd under Iran–Irak-krigen",
         description:
-          "Fredriksen fraktet olje ut av Persiabukta mens skip risikerte rakettangrep. [Reuters](${REUTERS_FREDRIKSEN}) beskriver perioden som sentral for den tidlige formuen.",
+          `Fredriksen fraktet olje ut av Persiabukta mens skip risikerte rakettangrep. [Reuters](${REUTERS_FREDRIKSEN}) beskriver perioden som sentral for den tidlige formuen.`,
       },
       {
         date: "1996–1997",
@@ -713,7 +713,7 @@ Det finnes ikke et ferskt og etterprøvbart anslag på Dæhlies samlede private 
         date: "1992–1998",
         title: "Blir en av tidenes vinterolympiere",
         description:
-          "Dæhlie vant åtte OL-gull og tolv OL-medaljer totalt, ifølge [Olympics.com](${OLYMPICS_DAEHLIE}).",
+          `Dæhlie vant åtte OL-gull og tolv OL-medaljer totalt, ifølge [Olympics.com](${OLYMPICS_DAEHLIE}).`,
       },
       {
         date: "1996",
@@ -743,7 +743,7 @@ Det finnes ikke et ferskt og etterprøvbart anslag på Dæhlies samlede private 
         date: "2024",
         title: "Svært sterkt investeringsår",
         description:
-          "Sisa Invest fikk et årsresultat på 124,5 millioner kroner, ifølge [E24](${E24_SISA_2024}). Egenkapitalen nådde 751,7 millioner.",
+          `Sisa Invest fikk et årsresultat på 124,5 millioner kroner, ifølge [E24](${E24_SISA_2024}). Egenkapitalen nådde 751,7 millioner.`,
       },
       {
         date: "2025",
@@ -788,7 +788,7 @@ Det finnes ikke et ferskt og etterprøvbart anslag på Dæhlies samlede private 
       {
         myth: "Dæhlie eier fortsatt hele klesmerket med navnet sitt.",
         reality:
-          "Merkevaren er en del av Active Brands, ifølge [FasterSkier](${FASTERSKIER_DAEHLIE}). Navnet lever videre i produktet, men virksomheten er større enn Dæhlies personlige selskap.",
+          `Merkevaren er en del av Active Brands, ifølge [FasterSkier](${FASTERSKIER_DAEHLIE}). Navnet lever videre i produktet, men virksomheten er større enn Dæhlies personlige selskap.`,
       },
       {
         myth: "782,8 millioner kroner er en eksakt privat formue.",
@@ -900,7 +900,7 @@ Northug hadde over 12 millioner kroner i skattbar formue i 2024. Holdingselskape
         date: "2007–2015",
         title: "Bygger en av langrennssportens sterkeste profiler",
         description:
-          "Han vant 13 VM-gull, to OL-gull og verdenscupen sammenlagt to ganger, ifølge [FIS](${FIS_NORTHUG}).",
+          `Han vant 13 VM-gull, to OL-gull og verdenscupen sammenlagt to ganger, ifølge [FIS](${FIS_NORTHUG}).`,
       },
       {
         date: "2011",
@@ -918,7 +918,7 @@ Northug hadde over 12 millioner kroner i skattbar formue i 2024. Holdingselskape
         date: "2020",
         title: "Omdømmekrise rammer sponsorinntektene",
         description:
-          "Etter dom for blant annet råkjøring avsluttet Uno-X sponsoravtalen, ifølge [E24](${E24_NORTHUG_SPONSOR}).",
+          `Etter dom for blant annet råkjøring avsluttet Uno-X sponsoravtalen, ifølge [E24](${E24_NORTHUG_SPONSOR}).`,
       },
       {
         date: "2025",
@@ -1087,7 +1087,7 @@ I 2025 omsatte World of Walker-konsernet for 224,2 millioner kroner og fikk et �
         date: "2015",
         title: "«Faded» blir det globale gjennombruddet",
         description:
-          "Etter avtale med MER/Sony ble «Fade» videreutviklet til «Faded» med vokal, ifølge [Sony Music](${SONY_WALKER}).",
+          `Etter avtale med MER/Sony ble «Fade» videreutviklet til «Faded» med vokal, ifølge [Sony Music](${SONY_WALKER}).`,
       },
       {
         date: "2016–2023",
@@ -1099,7 +1099,7 @@ I 2025 omsatte World of Walker-konsernet for 224,2 millioner kroner og fikk et �
         date: "2022",
         title: "Svært høyt overskudd",
         description:
-          "Finansavisen omtalte et samlet overskudd på over 210 millioner kroner i Walker-systemet, ifølge [FA](${FA_WALKER_2022}).",
+          `Finansavisen omtalte et samlet overskudd på over 210 millioner kroner i Walker-systemet, ifølge [FA](${FA_WALKER_2022}).`,
       },
       {
         date: "2024",
@@ -1294,7 +1294,7 @@ YouTube-inntektene er samlet i [Midtbø Invest](${PROFF_MIDTBO_INVEST}), som i 2
         date: "2005",
         title: "Juniorverdensmester",
         description:
-          "Han vant junior-VM i ledklatring og etablerte seg som et internasjonalt talent, ifølge [World Climbing](${WORLD_CLIMBING}).",
+          `Han vant junior-VM i ledklatring og etablerte seg som et internasjonalt talent, ifølge [World Climbing](${WORLD_CLIMBING}).`,
       },
       {
         date: "2011",
@@ -1318,7 +1318,7 @@ YouTube-inntektene er samlet i [Midtbø Invest](${PROFF_MIDTBO_INVEST}), som i 2
         date: "2024–2025",
         title: "Rúngne vokser kraftig",
         description:
-          "Rúngne omsatte for 46,9 millioner kroner i 2024. I 2025 ble selskapet omtalt med en verdsettelse på 100 millioner kroner, ifølge [DN](${DN_RUNGNE}).",
+          `Rúngne omsatte for 46,9 millioner kroner i 2024. I 2025 ble selskapet omtalt med en verdsettelse på 100 millioner kroner, ifølge [DN](${DN_RUNGNE}).`,
       },
       {
         date: "aug. 2026",
@@ -1356,7 +1356,7 @@ YouTube-inntektene er samlet i [Midtbø Invest](${PROFF_MIDTBO_INVEST}), som i 2
       "Algoritmeendringer kan redusere rekkevidden uten forvarsel.",
       "Kanalen er tett knyttet til Midtbøs person, helse og evne til å produsere nye videoer.",
       "Et internasjonalt publikum gir valuta-, toll- og logistikkrisiko.",
-      "Rúngne måtte hente ekstra kapital i 2026 etter tollproblemer, ifølge [Finansavisen](${FA_RUNGNE_TOLL}).",
+      `Rúngne måtte hente ekstra kapital i 2026 etter tollproblemer, ifølge [Finansavisen](${FA_RUNGNE_TOLL}).`,
       "Klær og utstyr binder kapital i lager og kan få svakere margin enn digitalt innhold.",
     ],
     mythVsReality: [
