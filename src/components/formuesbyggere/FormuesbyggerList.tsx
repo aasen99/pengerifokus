@@ -93,7 +93,7 @@ export function FormuesbyggerList({
           Om formuestallene ▾
         </summary>
         <p className="border-t border-stone-200 px-4 py-3 text-sm leading-relaxed text-stone-600">
-          {FORMUE_DISCLAIMER}
+          {FORMUE_DISCLAIMER}{" "}<Link href="/om/metode" className="font-medium text-orange-600 hover:underline">Se metode og kilder.</Link>
         </p>
       </details>
 

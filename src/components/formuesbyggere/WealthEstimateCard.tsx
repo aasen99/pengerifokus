@@ -1,7 +1,5 @@
-import {
-  FORMUE_DISCLAIMER,
-  FORMUE_ESTIMATE_SOURCE,
-} from "@/data/formuesbyggere-labels";
+import Link from "next/link";
+import { FORMUE_DISCLAIMER } from "@/data/formuesbyggere-labels";
 import { formatWealthEstimate } from "@/lib/wealth-estimate";
 import type { Formuesbygger } from "@/types/formuesbygger";
 
@@ -53,7 +51,7 @@ export function WealthEstimateCard({
         {profile.wealthContext}
       </p>
       <p className="mt-3 text-xs leading-relaxed text-stone-500">
-        {FORMUE_DISCLAIMER} {FORMUE_ESTIMATE_SOURCE}
+        {FORMUE_DISCLAIMER}{" "}<Link href="/om/metode" className="font-medium text-orange-600 hover:underline">Slik tolker vi formuestall.</Link>
       </p>
     </div>
   );

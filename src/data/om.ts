@@ -3,7 +3,7 @@ export const omPage = {
   seoTitle: "Om Penger i Fokus",
   seoDescription:
     "Penger i Fokus er et gratis norsk nettsted for privatøkonomi. Kalkulatorer, guider og forklaringer uten bankjargong, laget av Benjamin.",
-  lastModifiedIso: "2026-12-08",
+  lastModifiedIso: "2026-12-18",
   intro:
     "Penger i Fokus er laget for deg som vil forstå mer av din egen økonomi uten å måtte lese deg gjennom kompliserte vilkår, tunge faguttrykk eller innhold skrevet for økonomer.",
   sections: [
@@ -60,7 +60,7 @@ export const omPage = {
     {
       heading: "Kilder og rettelser",
       paragraphs: [
-        "Jeg forsøker å bruke pålitelige kilder, som offentlige nettsteder, offisielle vilkår og informasjon direkte fra selskapene som omtales.",
+        "Jeg forsøker å bruke pålitelige kilder, som offentlige nettsteder, offisielle vilkår og informasjon direkte fra selskapene som omtales. Les mer om [kilder og metode](/om/metode), inkludert hvordan vi skiller mellom markedsanslag og dokumenterte regnskapstall.",
         "Renter, priser, medlemsfordeler og vilkår kan endres. Du bør derfor kontrollere de endelige opplysningene hos den aktuelle tilbyderen før du tar en økonomisk beslutning.",
         "Kalkulatorene gir veiledende resultater og kan ikke erstatte personlig rådgivning.",
       ],

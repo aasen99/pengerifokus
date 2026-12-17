@@ -194,6 +194,12 @@ export const publicRoutes: PublicRoute[] = [
     path: "/om",
     priority: 0.7,
     changeFrequency: "yearly",
-    lastModified: "2026-08-19",
+    lastModified: "2026-12-18",
+  },
+  {
+    path: "/om/metode",
+    priority: 0.6,
+    changeFrequency: "monthly",
+    lastModified: "2026-12-18",
   },
 ];

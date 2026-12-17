@@ -1,3 +1,4 @@
+import Link from "next/link";
 import {
   groupSourcesByTier,
   SOURCE_TIER_DESCRIPTIONS,
@@ -6,8 +7,7 @@ import {
 } from "@/data/formuesbygger-articles/source-tiers";
 import type { FormuesbyggerSource } from "@/types/formuesbygger";
 
-const DEFAULT_INTRO =
-  "Vi prioriterer årsrapporter, SEC og Brønnøysund, deretter børsmeldinger, før Kapital og andre medier. Wikipedia og formueblogger brukes kun internt for å finne spor.";
+const DEFAULT_INTRO = "Kildene er gruppert etter type og dokumentasjonsnivå.";
 
 interface ArticleSourcesProps {
   sources: FormuesbyggerSource[];
@@ -74,7 +74,7 @@ export function ArticleSources({
       </summary>
 
       <div className="border-t border-stone-200 px-4 py-3">
-        <p className="text-xs leading-relaxed text-stone-600">{intro}</p>
+        <p className="text-xs leading-relaxed text-stone-600">{intro}{" "}<Link href="/om/metode" className="font-medium text-orange-600 hover:underline">Les om kildeprioriteringen.</Link></p>
         {sourcesByTier ? (
           <div className="mt-4 space-y-5">
             {SOURCE_TIER_DISPLAY_ORDER.map((tier) => {

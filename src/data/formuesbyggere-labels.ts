@@ -9,7 +9,7 @@ export const FORMUESBYGGERE_INTRO =
   "Hvordan kjente formuesbyggere bygde formuen, hvor verdien sitter, og hva som faktisk kan læres. Med tidslinje, kildehierarki og skillet mellom lønn, eierskap og kontroll.";
 
 export const FORMUE_DISCLAIMER =
-  "Formueanslagene er omtrentlige markedsverdier, ikke skattemessig ligningsformue. Norske profiler følger i hovedsak Kapital 400 (publiseres årlig). Internasjonale profiler følger Forbes Billionaires List. Tallene svinger med aksjekurser og eiendomspriser, og skal ikke behandles som fasit.";
+  "Tallene er veiledende. Markedsanslag, skattemessig formue og bokført egenkapital er ulike mål.";
 
 export const FORMUE_ESTIMATE_SOURCE =
   "Norske profiler: Kapital 400, eller dokumentert selskapsegenkapital når et Kapital-anslag mangler. Internasjonale: Forbes Billionaires List og tilsvarende medieestimater.";

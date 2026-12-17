@@ -1,6 +1,9 @@
 import type { Metadata } from "next";
 import { ToolPageHeader } from "@/components/verktoy/ToolPageHeader";
 import { SifoKalkulator } from "@/components/verktoy/SifoKalkulator";
+import { SifoKalkulatorSeoContent, sifoKalkulatorFaq } from "@/components/verktoy/SifoKalkulatorSeoContent";
+import { JsonLd } from "@/components/seo/JsonLd";
+import { getFaqPageJsonLd } from "@/lib/structured-data";
 import { ToolRelatedGuides } from "@/components/verktoy/ToolRelatedGuides";
 import { ToolPageSeo } from "@/components/seo/ToolPageSeo";
 import { createPageMetadata } from "@/lib/seo";
@@ -37,6 +40,9 @@ export default function SifoKalkulatorPage() {
       />
 
       <SifoKalkulator />
+
+      <JsonLd data={getFaqPageJsonLd(sifoKalkulatorFaq)} />
+      <SifoKalkulatorSeoContent />
 
       <ToolRelatedGuides
         guides={[
