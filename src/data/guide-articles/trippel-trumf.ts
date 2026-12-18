@@ -2,8 +2,6 @@ import type { GuideArticleContent } from "@/types/guide-article";
 import {
   TRIPPEL_TRUMF_CHECKED_AT,
   buildTrippelTrumfTableRows,
-  getNextTrippelTrumfDate,
-  getUpcomingTrippelTrumfDates,
   trippelTrumfDates2026,
 } from "@/data/trippel-trumf-dates";
 
@@ -26,44 +24,19 @@ function formatCheckedAt(iso: string): string {
   return `${day}. ${months[month - 1]} ${year}`;
 }
 
-const next = getNextTrippelTrumfDate();
-const upcoming = getUpcomingTrippelTrumfDates();
 const checkedLabel = formatCheckedAt(TRIPPEL_TRUMF_CHECKED_AT);
-
-const shortAnswer = next
-  ? next.status === "expected"
-    ? `Neste forventede Trippel-Trumf er ${next.label}. Datoen er basert på historisk mønster og er ikke offisielt bekreftet av Trumf ennå. Sjekk alltid [Trumfs egen side](https://www.trumf.no/trippel-trumf) før du planlegger storhandelen.`
-    : `Neste Trippel-Trumf er bekreftet til ${next.label}. Datoen er annonsert i SPARs kundeavis for uke 51–52. Sjekk [Trumfs egen side](https://www.trumf.no/trippel-trumf) for vilkår.`
-  : "Ingen kommende Trippel-Trumf-dato er registrert her akkurat nå. Følg [trumf.no/trippel-trumf](https://www.trumf.no/trippel-trumf) og Trumf-appen for neste kunngjøring.";
 
 export const trippelTrumf: Omit<GuideArticleContent, "readTimeMinutes"> = {
   slug: "trippel-trumf",
   seoTitle: "Trippel-Trumf 2026: datoer, bonus og tips",
   intro:
-    "Trippel-Trumf er utvalgte torsdager der Trumf-medlemmer får 3 % Trumf-bonus på dagligvarer i stedet for 1 %. Her får du oversikt over kommende og gjennomførte datoer i 2026, hva bonusen faktisk er, og hva du bør sjekke før du handler.",
-  shortAnswer,
+    "Trippel-Trumf er utvalgte torsdager der Trumf-medlemmer får 3 % Trumf-bonus på dagligvarer i stedet for 1 %. Her får du oversikt over gjennomførte datoer i 2026, hva bonusen faktisk er, og hva du bør sjekke før du handler.",
+  shortAnswer: "Den siste Trippel-Trumf-dagen i 2026 var torsdag 17. desember. Lurer du på når neste bonusdag kommer? Se [mulige Trippel-Trumf-datoer for 2027](/guider/trippel-trumf-2027).",
   sections: [
-    {
-      heading: "Kommende Trippel-Trumf-dager",
-      paragraphs: [
-        upcoming.length > 0
-          ? "Tabellen under viser kommende datoer. Forventede datoer følger historisk ukemønster. Trumf offentliggjør vanligvis den konkrete dagen med kort varsel."
-          : "Det er ingen kommende datoer i oversikten vår akkurat nå. Oppdateringen skjer når Trumf bekrefter neste torsdag.",
-        `Sist kontrollert ${checkedLabel}.`,
-      ],
-      table:
-        upcoming.length > 0
-          ? {
-              caption: "Kommende Trippel-Trumf 2026",
-              rows: buildTrippelTrumfTableRows(upcoming),
-            }
-          : undefined,
-      tip: "Sett gjerne forventede datoer i kalenderen, men vent med å regne dem som sikre til Trumf har bekreftet dem i appen eller på trumf.no.",
-    },
     {
       heading: "Alle Trippel-Trumf-datoer i 2026",
       paragraphs: [
-        "Trippel-Trumf faller normalt på én torsdag i måneden, bortsett fra juli. Enkelte måneder har hatt ekstra torsdag. Status «forventet» betyr historisk mønster, ikke offisiell årsplan.",
+        "I 2026 var det 14 Trippel-Trumf-torsdager. Mars, mai og desember hadde to hver, mens juli var uten kampanje.",
       ],
       table: {
         caption: `Trippel-Trumf 2026 (kontrollert ${checkedLabel})`,
@@ -109,11 +82,7 @@ export const trippelTrumf: Omit<GuideArticleContent, "readTimeMinutes"> = {
   faq: [
     {
       question: "Når er neste Trippel-Trumf?",
-      answer: next
-        ? next.status === "expected"
-          ? `Neste forventede dato er ${next.label}. Trumf bekrefter vanligvis dagen med kort varsel, så sjekk trumf.no eller appen før du handler.`
-          : `Neste bekreftede dato er ${next.label}. SPAR har annonsert kampanjen i kundeavisen for uke 51–52.`
-        : "Vi har ingen kommende dato i oversikten akkurat nå. Følg Trumf-appen og trumf.no.",
+      answer: "Følg med i Trumf-appen eller på trumf.no for bekreftelse av første dato i 2027.",
     },
     {
       question: "Er datoene offisielle?",

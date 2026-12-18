@@ -75,7 +75,7 @@ export const trumf: FordelArticleContent = {
       paragraphs: [
         "Trippel-Trumf er utvalgte dager der medlemmer får 3 % Trumf-bonus. Trumf beskriver dette som 1 % grunnbonus pluss 2 % ekstra Trippel-Trumf-bonus.",
         "Trippel-Trumf gjelder normalt hos flere dagligvarekjeder tilknyttet Trumf. Hvilke dager som gjelder, varierer og bør sjekkes hos Trumf.",
-        "Se [oversikten over Trippel-Trumf-datoer i 2026](/guider/trippel-trumf) for kommende og gjennomførte torsdager.",
+        "Se [mulige Trippel-Trumf-datoer for 2027](/guider/trippel-trumf-2027) og [alle bonusdagene i 2026](/guider/trippel-trumf).",
       ],
     },
     {

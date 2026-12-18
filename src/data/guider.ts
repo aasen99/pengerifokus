@@ -6,6 +6,19 @@
  */
 export const guider: Guide[] = [
   {
+    id: "guide-27",
+    slug: "trippel-trumf-2027",
+    articleKind: "aktuelt",
+    status: "published",
+    featured: true,
+    title: "Trippel-Trumf 2027 – når er neste bonustorsdag?",
+    description: "14. eller 21. januar? Se mulige Trippel-Trumf-datoer for 2027, hva Trumf har bekreftet og hvor mye du kan spare på å vente med handelen.",
+    category: "Bonus",
+    tags: ["Trippel-Trumf 2027", "Trippeltrumf", "Trumf", "dagligvarer", "Trumf Pay"],
+    createdAt: "2026-12-18",
+    updatedAt: "2026-12-18",
+  },
+  {
     "id": "guide-26",
     "slug": "skattekort-2027",
     "articleKind": "aktuelt",
@@ -396,7 +409,7 @@ export const guider: Guide[] = [
     featured: true,
     title: "Trippel-Trumf 2026: datoer og oversikt",
     description:
-      "Se kommende og gjennomførte Trippel-Trumf-datoer i 2026, hva 3–5 % bonus betyr, og hvordan du sjekker at dagen er bekreftet.",
+      "Se alle Trippel-Trumf-datoene i 2026, hva 3–5 % bonus betyr, og hvordan du sjekker at dagen er bekreftet.",
     category: "Bonus",
     tags: [
       "trippel-trumf",
@@ -410,7 +423,7 @@ export const guider: Guide[] = [
       "dagligvarer",
     ],
     createdAt: "2026-09-07",
-    updatedAt: "2026-12-14",
+    updatedAt: "2026-12-18",
   },
   {
     id: "guide-12",

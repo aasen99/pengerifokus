@@ -17,6 +17,7 @@ import { sifoSammenligneHusholdninger } from "./sifo-sammenligne-husholdninger";
 import { stromregningOgNorgespris } from "./stromregning-og-norgespris";
 import { drivstoffpriser } from "./drivstoffpriser";
 import { lanerammeForBoligkjop } from "./laneramme-for-boligkjop";
+import { trippelTrumf2027 } from "./trippel-trumf-2027";
 import { trippelTrumf } from "./trippel-trumf";
 import { rentemoteSeptember2026 } from "./rentemote-september-2026";
 import { statsbudsjettet2027 } from "./statsbudsjettet-2027";
@@ -68,6 +69,7 @@ const guideArticles: Record<string, GuideArticleContent> = {
   "stromregning-og-norgespris": withReadTime(stromregningOgNorgespris),
   drivstoffpriser: withReadTime(drivstoffpriser),
   "laneramme-for-boligkjop": withReadTime(lanerammeForBoligkjop),
+  "trippel-trumf-2027": withReadTime(trippelTrumf2027),
   "trippel-trumf": withReadTime(trippelTrumf),
 };
 
