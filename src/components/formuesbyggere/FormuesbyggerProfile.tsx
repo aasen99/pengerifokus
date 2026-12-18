@@ -49,7 +49,7 @@ function TimelineSection({
               <p className="font-medium text-stone-900">{event.title}</p>
               {event.description && (
                 <p className="mt-1 leading-relaxed text-stone-600">
-                  {event.description}
+                  {renderTextWithLinks(event.description)}
                 </p>
               )}
             </div>
@@ -222,7 +222,7 @@ export function FormuesbyggerProfile({
                     className="flex gap-3 leading-relaxed text-stone-600"
                   >
                     <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-orange-500" />
-                    <span>{item}</span>
+                    <span>{renderTextWithLinks(item)}</span>
                   </li>
                 ))}
               </ul>
@@ -239,7 +239,7 @@ export function FormuesbyggerProfile({
                     className="rounded-xl border border-stone-200 px-4 py-3"
                   >
                     <p className="text-sm font-medium text-stone-500">Myte</p>
-                    <p className="mt-1 text-stone-700">{pair.myth}</p>
+                    <p className="mt-1 text-stone-700">{renderTextWithLinks(pair.myth)}</p>
                     <p className="mt-3 text-sm font-medium text-stone-500">
                       Virkelighet
                     </p>
