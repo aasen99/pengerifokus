@@ -15,14 +15,18 @@ export interface FormuesbyggerFaqItem {
   answer: string;
 }
 
+function plainText(text: string): string {
+  return text.replace(/\[([^\]]+)\]\([^)]+\)/g, "$1").replace(/\*\*([^*]+)\*\*/g, "$1").replace(/\s+/g, " ").trim();
+}
+
 function firstSentence(text: string): string {
-  const normalized = text.replace(/\s+/g, " ").trim();
+  const normalized = plainText(text);
   const match = normalized.match(/^(.+?[.!?])(?:\s|$)/);
   return match?.[1] ?? normalized;
 }
 
 function clipAnswer(text: string, maxLength = 320): string {
-  const normalized = text.replace(/\s+/g, " ").trim();
+  const normalized = plainText(text);
   if (normalized.length <= maxLength) return normalized;
   const trimmed = normalized.slice(0, maxLength - 1);
   const lastSpace = trimmed.lastIndexOf(" ");
@@ -40,7 +44,7 @@ export function buildFormuesbyggerMetaDescription(
   article: FormuesbyggerArticle,
 ): string {
   if (article.metaDescription) {
-    return trimMetaDescription(article.metaDescription);
+    return trimMetaDescription(plainText(article.metaDescription));
   }
 
   const wealth = formatWealthEstimate(profile.wealthEstimate);
@@ -87,7 +91,7 @@ export function buildFormuesbyggerFaq(
   profile: Formuesbygger,
   article: FormuesbyggerArticle,
 ): FormuesbyggerFaqItem[] {
-  if (article.faq?.length) return article.faq;
+  if (article.faq?.length) return article.faq.map(({ question, answer }) => ({ question: plainText(question), answer: plainText(answer) }));
 
   const name = profile.name;
   const wealth = formatWealthEstimate(profile.wealthEstimate);

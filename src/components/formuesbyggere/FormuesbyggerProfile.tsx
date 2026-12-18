@@ -196,9 +196,13 @@ export function FormuesbyggerProfile({
                 <h2 className="text-lg font-semibold text-stone-900">
                   Eierskap versus kontroll
                 </h2>
-                <p className="mt-3 leading-relaxed text-stone-600">
-                  {withTerms(article.ownershipVsControl)}
-                </p>
+                {article.ownershipVsControl.split(/\n\s*\n/).map((paragraph) => (
+                  <p key={paragraph} className="mt-3 leading-relaxed text-stone-600">
+                    {paragraph.split(/\*\*([^*]+)\*\*/g).map((part, index) =>
+                      index % 2 ? <strong key={index}>{withTerms(part)}</strong> : withTerms(part),
+                    )}
+                  </p>
+                ))}
               </section>
             )}
 
